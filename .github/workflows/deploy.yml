@@ -1,0 +1,45 @@
+# Checks the plan, then publishes the site/ folder to GitHub Pages.
+# Runs on every push to main (including the nightly and weekly AI updates) and on demand.
+name: Check and deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Rebuilds site/data/exercises.js from exercise_library.csv and checks week.js.
+      # If the plan is invalid or breaks a restriction, this fails and nothing is deployed,
+      # so the phone keeps the last good version.
+      - name: Check plan
+        run: python tools/build_site_data.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14181d">
+  <title>Workout</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Workout">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <div class="brand">
+        <span class="brand-name">Workout</span>
+        <span class="week-title" id="weekTitle"></span>
+      </div>
+      <button class="icon-btn" id="menuBtn" aria-label="Menu">⋯</button>
+    </div>
+    <nav class="days" id="dayStrip" aria-label="Days of the week"></nav>
+  </header>
+
+  <div id="banner"></div>
+  <main id="day"></main>
+
+  <div class="timer" id="timer" hidden>
+    <div class="timer-label" id="timerLabel"></div>
+    <div class="timer-time" id="timerTime">0:00</div>
+    <button class="timer-btn" id="timerAdd">+15</button>
+    <button class="timer-btn" id="timerSkip">Skip</button>
+  </div>
+
+  <div class="sheet-backdrop" id="sheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true">
+      <button class="sheet-close" id="sheetClose" aria-label="Close">✕</button>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+
+  <!-- Data (later loaded as JSON from the repo) -->
+  <script src="data/exercises.js"></script>
+  <script src="data/restrictions.js"></script>
+  <script src="data/week.js"></script>
+  <script src="data/messages.js"></script>
+  <!-- Core and modules -->
+  <script src="js/core.js"></script>
+  <script src="js/timer.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/runner.js"></script>
+  <script src="js/plates.js"></script>
+  <script src="js/activity.js"></script>
+  <script src="js/sync.js"></script>
+  <script src="js/blocks/list.js"></script>
+  <script src="js/blocks/strength.js"></script>
+  <script src="js/blocks/circuit.js"></script>
+  <script src="js/blocks/cardio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

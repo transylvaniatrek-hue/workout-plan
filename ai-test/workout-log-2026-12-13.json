@@ -1,0 +1,173 @@
+{
+  "exported_at": "2026-12-13T19:45:00-05:00",
+  "week": "2026-W51",
+  "logs": [
+    {
+      "date": "2026-12-13",
+      "blocks": {
+        "0": {
+          "done": {
+            "0": true,
+            "1": true,
+            "2": true
+          }
+        },
+        "1": {
+          "sets": [
+            {
+              "w": 45,
+              "r": 10,
+              "done": true
+            },
+            {
+              "w": 95,
+              "r": 5,
+              "done": true
+            },
+            {
+              "w": 135,
+              "r": 3,
+              "done": true
+            },
+            {
+              "w": 175,
+              "r": 7,
+              "done": true
+            }
+          ],
+          "rir": "2"
+        },
+        "2": {
+          "round": 2,
+          "st": [
+            {
+              "rounds": [
+                {
+                  "w": 45,
+                  "r": 12,
+                  "done": true
+                },
+                {
+                  "w": 45,
+                  "r": 12,
+                  "done": true
+                },
+                {
+                  "w": 45,
+                  "r": 11,
+                  "done": true
+                }
+              ],
+              "feel": "right"
+            },
+            {
+              "rounds": [
+                {
+                  "w": 35,
+                  "r": 10,
+                  "done": true
+                },
+                {
+                  "w": 35,
+                  "r": 9,
+                  "done": true
+                },
+                {
+                  "w": 35,
+                  "r": 7,
+                  "done": true
+                }
+              ],
+              "feel": "hard"
+            },
+            {
+              "rounds": [
+                {
+                  "w": 120,
+                  "r": 12,
+                  "done": true
+                },
+                {
+                  "w": 120,
+                  "r": 12,
+                  "done": true
+                },
+                {
+                  "w": 120,
+                  "r": 10,
+                  "done": true
+                }
+              ],
+              "feel": "right"
+            },
+            {
+              "rounds": [
+                {
+                  "w": 40,
+                  "r": 15,
+                  "done": true
+                },
+                {
+                  "w": 40,
+                  "r": 15,
+                  "done": true
+                },
+                {
+                  "w": 40,
+                  "r": 15,
+                  "done": true
+                }
+              ],
+              "feel": "easy"
+            },
+            {
+              "rounds": [
+                {
+                  "w": 60,
+                  "r": 12,
+                  "done": true
+                },
+                {
+                  "w": 60,
+                  "r": 10,
+                  "done": true
+                },
+                {
+                  "w": 60,
+                  "r": 8,
+                  "done": true
+                }
+              ],
+              "feel": "hard"
+            },
+            {
+              "rounds": [
+                {
+                  "r": 30,
+                  "done": true
+                },
+                {
+                  "r": 30,
+                  "done": true
+                },
+                {
+                  "r": 30,
+                  "done": true
+                }
+              ],
+              "feel": "right"
+            }
+          ]
+        }
+      },
+      "session": {
+        "rpe": 7,
+        "minutes": 52,
+        "saved": true,
+        "saved_at": "2026-12-13T19:42:00-05:00",
+        "note": "Bench felt solid, 175 for 7 with maybe 2 left. DB shoulder press: slight pinch in the front of my left shoulder at the top of the press in round 3, so I stopped at 7. Face pulls way too light. Curls got hard fast. Knee felt fine all session. Heads up: tomorrow I only have about 35 minutes before work."
+      },
+      "updated_at": "2026-12-13T19:42:00-05:00"
+    }
+  ]
+}
