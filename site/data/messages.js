@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-13-bike-cables",
+    "date": "2026-12-13",
+    "text": "Good first session. Your bench top set went well past 8 reps, so week 2 starts heavier. Wednesday: triceps pushdown on the Weider, lateral raise on the Titan, so no swapping. Please log session minutes. Question: has your PT cleared mountain biking for Friday? Answer in your next session's Notes."
+  },
+  {
     "id": "2026-12-13-welcome",
     "date": "2026-12-13",
     "text": "Welcome to week 1. Each night I'll review your log and adjust the rest of the week. Answer any questions I ask here in the Notes box of your next session report."

@@ -25,6 +25,8 @@ When a restriction ends, move it to the history section below with a one-line ou
 - Dumbbells go up to 50 lb. Heavier carries use the trap bar or a barbell (Zercher carry).
 - No sandbag. The slam ball is too light for bear-hug carries; use the goblet carry or Zercher carry instead.
 - No indoor bike. Mountain biking is outdoor only and depends on the weather.
+- Cable stations in one circuit must use different machines (2026-12-13: lat pulldown and face pull ended up on the same machine, so Jim swapped lat pulldown for band-assisted pull-ups). Weider Pro 575 = lat bar, low row, triceps rope/bar; Titan = dual pulleys. Name the machine in the station note.
+- Jim also has a purple band (about 25–80 lb assistance), not on the equipment list; he uses it for band-assisted pull-ups (foot in band).
 
 ## Injury and health history
 
@@ -33,6 +35,8 @@ When a restriction ends, move it to the history section below with a one-line ou
 ## Trends and observations
 
 - Program started 2026-12-13. Week 1 finds working weights; no trends yet.
+- 2026-12-13 Upper A (RPE 7, minutes not logged): bench 95×5, 110×3, top set 110×13 at RIR 3 (well past the 5–8 target; e1RM ≈ 158 lb Epley, likely an underestimate). Circuit, 3 rounds: one-arm DB row 35×12 easy; DB shoulder press 25×12 right; band-assisted pull-up (purple band) ×10 hard; face pull 80×15 right; EZ-bar curl 50×12 right; plank 30 s easy.
+- Still need Jim's answer: did the PT clear mountain biking? Asked 2026-12-13.
 
 ## Restriction history
 

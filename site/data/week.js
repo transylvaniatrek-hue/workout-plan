@@ -331,19 +331,22 @@ window.WO_DATA.week = {
               "exercise": "cable_lateral_raise",
               "reps": "12–15",
               "per_side": true,
-              "weight": null
+              "weight": null,
+              "note": "Titan, low pulley"
             },
             {
               "exercise": "triceps_pushdown",
               "reps": "10–12",
-              "weight": null
+              "weight": null,
+              "note": "Weider, high pulley"
             },
             {
               "exercise": "dead_bug",
               "reps": "8",
               "per_side": true
             }
-          ]
+          ],
+          "note": "Set up both cable stations first so nothing is swapped."
         }
       ]
     },
