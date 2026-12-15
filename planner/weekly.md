@@ -27,7 +27,7 @@ The logs are in the Google Sheet **Workout log** (spreadsheet id `11ZynB0E5hwmvx
 3. **Block plan.** Keep `block-plan.md` current. If the week that is ending was the last week of a block, write the next block (4–6 weeks): its focus, which weeks build, the deload and test week, and targets using the Next target formula. Block 1 runs December 13, 2026 to January 16, 2027: week 1 finds weights, weeks 2–4 build, and week 5 is a deload with fitness tests.
 4. **Next week.** Before replacing `site/data/week.js`, copy it to `history/weeks/<its start date>.js`. Then write the new week (Sunday–Saturday), following the rule set:
    - the block plan's goal for this week, the weekly structure rules, the session format (main lift, then a circuit), and short session-specific warm-ups with no cool-downs
-   - core work 2–3 times a week, run-only or ride-only days where useful, and weather-dependent rides with an indoor alternative (check the NWS forecast for Brevard, NC: https://forecast.weather.gov/MapClick.php?lat=35.2334&lon=-82.7343)
+   - core work 2–3 times a week, run-only or ride-only days where useful, and weather-dependent rides with an indoor alternative (check the NWS forecast for Brevard, NC from api.weather.gov, as in step 4 of `planner/nightly.md`)
    - every active restriction, including the standing "Training alone" rule
    - progression from the logs: suggested weights for every exercise that has data; `null` ("find") only for new exercises
    - circuit timer fields (rounds, work and rest times, sides) chosen for each workout; short on-screen text
