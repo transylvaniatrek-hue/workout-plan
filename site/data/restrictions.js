@@ -21,9 +21,23 @@ window.WO_DATA.restrictions = [
     "end": "2027-01-01",
     "summary": "Avoid deep knee bends for 3 weeks.",
     "rules": [
-      { "action": "exclude", "where": { "deep_knee_flexion": ["yes"] } },
-      { "action": "caution", "where": { "deep_knee_flexion": ["partial"] },
-        "note": "Keep the knee bend shallower than about 90 degrees. Stop if the knee complains." }
+      {
+        "action": "exclude",
+        "where": {
+          "deep_knee_flexion": [
+            "yes"
+          ]
+        }
+      },
+      {
+        "action": "caution",
+        "where": {
+          "deep_knee_flexion": [
+            "partial"
+          ]
+        },
+        "note": "Keep the knee bend shallower than about 90 degrees. Stop if the knee complains."
+      }
     ]
   },
   {
@@ -35,9 +49,38 @@ window.WO_DATA.restrictions = [
     "show_banner": false,
     "summary": "No spotter. Heavy work is fine, but no max attempts on lifts where a failed rep pins you.",
     "rules": [
-      { "action": "caution", "tag": "Solo",
-        "exercises": ["bench_press", "incline_bench_press", "close_grip_bench_press", "back_squat", "front_squat", "box_squat", "zercher_squat", "good_morning"],
-        "note": "No spotter: no max or to-failure sets; stop with at least 2 reps left. Set the safety arms first (bench: just below chest height; squats: just below the bottom position)." }
+      {
+        "action": "caution",
+        "tag": "Solo",
+        "exercises": [
+          "bench_press",
+          "incline_bench_press",
+          "close_grip_bench_press",
+          "back_squat",
+          "front_squat",
+          "box_squat",
+          "zercher_squat",
+          "good_morning"
+        ],
+        "note": "No spotter: no max or to-failure sets; stop with at least 2 reps left. Set the safety arms first (bench: just below chest height; squats: just below the bottom position)."
+      }
+    ]
+  },
+  {
+    "id": "jim-dislikes",
+    "title": "Exercises Jim doesn't want",
+    "source": "Jim",
+    "start": "2026-12-15",
+    "end": "9999-12-31",
+    "show_banner": false,
+    "summary": "Jim asked not to do these again. Use a substitute (kb_swing or hip_thrust for the pull-through).",
+    "rules": [
+      {
+        "action": "exclude",
+        "exercises": [
+          "cable_pull_through"
+        ]
+      }
     ]
   }
 ];

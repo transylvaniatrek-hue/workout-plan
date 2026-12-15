@@ -2,6 +2,18 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2026-12-14 · nightly
+
+Reviewed: Mon Dec 14 (Lower A), the only day since the Dec 13 nightly. Done, session RPE 4; minutes not logged, so session load unknown (about 200 if the planned 50 min). RDL main lift skipped (short on time before driving out of town), so no RDL e1RM yet. Circuit 3 rounds: KB swing 35×15 easy; cable pull-through unrated (Jim doesn't want it again); sled backward drag 180 lb × 30 s easy; suspension hamstring curl ×12 easy; single-leg calf raise 40×15 right; Pallof press 40 lb on the Titan ×10 right (prefers cable to band). No pain reported. Jim can't train Tue Dec 15 (driving). No runs or carries logged yet, so no spike ratio. Lower-body sessions this week: Mon (partial) and Thu, so the twice-a-week floor holds. NWS forecast for Friday's ride could not be read again (fetch permission not granted); the treadmill alternative stays. PT clearance for biking still unanswered. Restrictions applied: knee (no deep knee bends), Training alone, new standing exclusion of cable pull-through.
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Tue Dec 15 | Whole day | Easy run → rest (travel day) | Dec 14 note: driving all day, can't work out |
+| Sat Dec 19 | Whole day | Rest → 25 min easy AssaultRunner run (skip if Friday was already a treadmill run) | Keeps the week-1 easy-run heart-rate baseline and conditioning count (find-your-weights week; reshuffle missed sessions within the week, no cramming) |
+| Thu Dec 17 | Main lift | Hip thrust → Romanian deadlift (find weight, top set 6–8 at RIR 2–3) | RDL skipped Dec 14; week 1 finds main-lift weights, and the RDL is the priority hinge. Hip thrust weight found in week 2 instead, so hinge volume isn't doubled |
+| Standing | cable_pull_through | Excluded from 2026-12-15 (restriction "jim-dislikes") | Dec 14 note: doesn't want this exercise again |
+| Wed–Fri | Weights | No weight changes; Thursday/Friday exercises weren't logged yet | Find-your-weights week |
+
 ## 2026-12-13 · nightly
 
 Reviewed: Sun Dec 13 (Upper A), the only day since setup. Done, session RPE 7; minutes not logged, so session load unknown (about 350 if the planned 50 min). Bench ramp 95×5, 110×3, top set 110×13 at RIR 3 → e1RM ≈ 158 lb (Epley; 13 reps is above the reliable range, so treat as a floor). Circuit 3 rounds: one-arm DB row 35 easy, DB shoulder press 25 right, face pull 80 right, EZ-bar curl 50 right, plank 30 s easy. Lat pulldown replaced by band-assisted pull-ups (purple band, 10 reps, hard) because it shared a machine with face pulls. No pain reported; knee restriction and Training alone rule applied. No runs or carries yet, so no spike ratio. NWS forecast for Friday's ride could not be read tonight (page fetch not permitted); the treadmill alternative stays, and the forecast will be rechecked in a later nightly run. PT clearance for biking still unknown.

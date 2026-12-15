@@ -19,6 +19,8 @@ When a restriction ends, move it to the history section below with a one-line ou
 - No cool-downs. Warm-ups short (about 4–5 min) and specific to the session.
 - Likes the full-screen circuit timer. Set rounds, work and rest times, and sides per workout in the plan file.
 - Rescue calls can replace or cancel a session; these show up in the log as other activities or skipped days.
+- Doesn't want cable pull-throughs again (2026-12-14); excluded by the standing "jim-dislikes" restriction. Use kb_swing or hip_thrust instead.
+- Prefers the Pallof press on the Titan cable (40 lb on 2026-12-14) over the band. Program it as a cable station on the Titan.
 
 ## Equipment notes
 
@@ -36,7 +38,16 @@ When a restriction ends, move it to the history section below with a one-line ou
 
 - Program started 2026-12-13. Week 1 finds working weights; no trends yet.
 - 2026-12-13 Upper A (RPE 7, minutes not logged): bench 95×5, 110×3, top set 110×13 at RIR 3 (well past the 5–8 target; e1RM ≈ 158 lb Epley, likely an underestimate). Circuit, 3 rounds: one-arm DB row 35×12 easy; DB shoulder press 25×12 right; band-assisted pull-up (purple band) ×10 hard; face pull 80×15 right; EZ-bar curl 50×12 right; plank 30 s easy.
-- Still need Jim's answer: did the PT clear mountain biking? Asked 2026-12-13.
+- 2026-12-14 Lower A (RPE 4, minutes not logged): short on time before driving out of town, so skipped the RDL main lift (RDL weight still unknown). Circuit, 3 rounds: KB swing 35×15 easy; cable pull-through done, unrated (disliked); sled backward drag 180 lb × 30 s easy; suspension hamstring curl ×12 easy; single-leg calf raise 40×15 right; Pallof press 40 lb (Titan) ×10 right. No pain reported. Starting points for week 2: KB swing heavier than 35, sled drag above 180, hamstring curl harder variation or more reps.
+
+## Schedule
+
+- 2026-12-14: driving out of town; can't train Tue Dec 15. Unknown how long he's away or whether he has the home gym Wed–Fri (asked 2026-12-14).
+
+## Open questions
+
+- Did the PT clear mountain biking? Asked 2026-12-13 and 2026-12-14; no answer yet.
+- How long is Jim away, and does he have the home gym Wed–Fri? Asked 2026-12-14.
 
 ## Restriction history
 

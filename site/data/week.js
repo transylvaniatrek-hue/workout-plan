@@ -223,17 +223,13 @@ window.WO_DATA.week = {
     },
     {
       "date": "2026-12-15",
-      "title": "Easy run",
-      "focus": "Baseline easy-effort heart rate",
-      "est_minutes": 30,
+      "title": "Rest (travel)",
+      "focus": "Driving day",
+      "est_minutes": 0,
       "blocks": [
         {
-          "type": "cardio",
-          "title": "Run",
-          "exercise": "treadmill_easy_run",
-          "duration_min": 25,
-          "intensity": "Easy: you can talk in full sentences (RPE 3–4)",
-          "note": "Warm-up: walk briskly for the first 3–5 min, then settle into the easy pace. Log average heart rate if you have it. This sets your easy zone."
+          "type": "rest",
+          "note": "Travel day. The easy run moved to Saturday."
         }
       ]
     },
@@ -353,7 +349,7 @@ window.WO_DATA.week = {
     {
       "date": "2026-12-17",
       "title": "Lower B + carries",
-      "focus": "Glute strength, single-leg control and carries",
+      "focus": "Find RDL weight, single-leg control and carries",
       "est_minutes": 55,
       "blocks": [
         {
@@ -374,8 +370,9 @@ window.WO_DATA.week = {
         {
           "type": "strength",
           "title": "Main lift",
-          "exercise": "hip_thrust",
-          "rest_sec": 120,
+          "exercise": "romanian_deadlift",
+          "rest_sec": 150,
+          "note": "Barbell. Hinge only as far as your back stays flat.",
           "sets": [
             {
               "label": "Warm-up",
@@ -482,31 +479,17 @@ window.WO_DATA.week = {
     },
     {
       "date": "2026-12-19",
-      "title": "Rest",
-      "focus": "Recover",
-      "est_minutes": 10,
+      "title": "Easy run",
+      "focus": "Baseline easy-effort heart rate",
+      "est_minutes": 30,
       "blocks": [
         {
-          "type": "rest",
-          "note": "Full rest day. Optional 10 min of easy mobility. The plan for week 2 is written tonight."
-        },
-        {
-          "type": "mobility",
-          "title": "Optional mobility",
-          "items": [
-            {
-              "exercise": "cat_cow",
-              "dose": "6"
-            },
-            {
-              "exercise": "thoracic_open_book",
-              "dose": "6 per side"
-            },
-            {
-              "exercise": "foam_roll",
-              "dose": "5 min, anywhere tight"
-            }
-          ]
+          "type": "cardio",
+          "title": "Run",
+          "exercise": "treadmill_easy_run",
+          "duration_min": 25,
+          "intensity": "Easy: brisk walk 3–5 min, then talk-in-sentences pace (RPE 3–4)",
+          "note": "Skip if Friday was a treadmill run. Log heart rate."
         }
       ]
     }

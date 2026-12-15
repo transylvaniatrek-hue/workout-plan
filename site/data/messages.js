@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-14-travel",
+    "date": "2026-12-14",
+    "text": "Safe drive. Tuesday is now a rest day; the easy run moved to Saturday. Thursday's main lift is now the RDL you skipped. Pull-throughs are gone for good; Pallof press will use the Titan. Questions: how long are you away, and will you have the home gym Wed–Fri? Has your PT cleared biking? Answer in your next Notes."
+  },
+  {
     "id": "2026-12-13-bike-cables",
     "date": "2026-12-13",
     "text": "Good first session. Your bench top set went well past 8 reps, so week 2 starts heavier. Wednesday: triceps pushdown on the Weider, lateral raise on the Titan, so no swapping. Please log session minutes. Question: has your PT cleared mountain biking for Friday? Answer in your next session's Notes."
