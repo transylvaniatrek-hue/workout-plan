@@ -2,6 +2,15 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2026-12-15 · nightly
+
+Reviewed: Tue Dec 15, the only day since the Dec 14 nightly. Planned travel rest day; no log row, as expected (not a missed session). No new notes, so the open questions (PT clearance for biking; how long Jim is away and whether he has the home gym Wed–Fri) are still unanswered. No new pain, restrictions or activities. Numbers unchanged from Dec 14: bench e1RM ≈ 158 lb (floor); no RDL e1RM yet; no runs or carries logged, so no spike ratio; session loads unknown (minutes not logged). NWS forecast for Brevard (api.weather.gov, GSP 50,59, read tonight): Thu Dec 17 PoP 24%, slight chance of light snow, 0.01 in. precip, no snow or ice accumulation; Fri Dec 18 PoP 1%, sunny, 0.00 in., high 46°F, low 25°F; Sat Dec 19 PoP 11%, 0.00 in. Friday's ride passes every weather rule (under 60% and 0.25 in., day before well under 0.5 in., no thunderstorms or ice). Restrictions applied: knee (no deep knee bends), Training alone, jim-dislikes (cable pull-through).
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Fri Dec 18 | Ride note | "Nightly check will confirm the forecast" → forecast dry, ride midday (low 25°F); PT condition kept; treadmill alternative kept | NWS forecast passes the weather rules; PT clearance still unanswered |
+| Wed–Sat | Exercises and weights | No changes | No new logs since Dec 14; find-your-weights week |
+
 ## 2026-12-14 · nightly
 
 Reviewed: Mon Dec 14 (Lower A), the only day since the Dec 13 nightly. Done, session RPE 4; minutes not logged, so session load unknown (about 200 if the planned 50 min). RDL main lift skipped (short on time before driving out of town), so no RDL e1RM yet. Circuit 3 rounds: KB swing 35×15 easy; cable pull-through unrated (Jim doesn't want it again); sled backward drag 180 lb × 30 s easy; suspension hamstring curl ×12 easy; single-leg calf raise 40×15 right; Pallof press 40 lb on the Titan ×10 right (prefers cable to band). No pain reported. Jim can't train Tue Dec 15 (driving). No runs or carries logged yet, so no spike ratio. Lower-body sessions this week: Mon (partial) and Thu, so the twice-a-week floor holds. NWS forecast for Friday's ride could not be read again (fetch permission not granted); the treadmill alternative stays. PT clearance for biking still unanswered. Restrictions applied: knee (no deep knee bends), Training alone, new standing exclusion of cable pull-through.
