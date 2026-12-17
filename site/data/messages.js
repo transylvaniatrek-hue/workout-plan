@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-16-welcome-back",
+    "date": "2026-12-16",
+    "text": "Welcome back, and thanks for the answers. With the PT's OK, Friday's ride is on: sunny, but 24°F in the morning, so go midday. Barbell inverted rows are a fine swap for the straps. Today's log still shows as started, not saved: please tap save, and add session minutes when you can."
+  },
+  {
     "id": "2026-12-14-travel",
     "date": "2026-12-14",
     "text": "Safe drive. Tuesday is now a rest day; the easy run moved to Saturday. Thursday's main lift is now the RDL you skipped. Pull-throughs are gone for good; Pallof press will use the Titan. Questions: how long are you away, and will you have the home gym Wed–Fri? Has your PT cleared biking? Answer in your next Notes."

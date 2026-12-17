@@ -468,11 +468,11 @@ window.WO_DATA.week = {
           "exercise": "mtb_endurance_ride",
           "duration_min": 50,
           "intensity": "Easy: mostly conversational; walk steep technical climbs",
-          "note": "First 10 min very easy. Forecast dry and sunny, morning low 25°F: ride midday. Only if the PT is OK with biking.",
+          "note": "PT cleared biking. First 10 min very easy. Sunny, low 24°F: ride midday.",
           "alternative": {
             "exercise": "treadmill_easy_run",
             "duration_min": 30,
-            "when": "Rain, wet trails, or biking not cleared"
+            "when": "Rain or wet trails"
           }
         }
       ]
