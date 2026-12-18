@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-17-knee-copenhagen",
+    "date": "2026-12-17",
+    "text": "Good RDL: 145×8 with 3 in reserve. Copenhagen planks are off the plan until at least Jan 1 because of your knee. Friday's ride is on (sunny, 26°F morning); stop if the knee complains. Questions: did the knee feel normal after the session, and will you tell your PT? Answer in your next Notes."
+  },
+  {
     "id": "2026-12-16-welcome-back",
     "date": "2026-12-16",
     "text": "Welcome back, and thanks for the answers. With the PT's OK, Friday's ride is on: sunny, but 24°F in the morning, so go midday. Barbell inverted rows are a fine swap for the straps. Today's log still shows as started, not saved: please tap save, and add session minutes when you can."

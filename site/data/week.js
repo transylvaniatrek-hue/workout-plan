@@ -468,7 +468,7 @@ window.WO_DATA.week = {
           "exercise": "mtb_endurance_ride",
           "duration_min": 50,
           "intensity": "Easy: mostly conversational; walk steep technical climbs",
-          "note": "PT cleared biking. First 10 min very easy. Sunny, low 24°F: ride midday.",
+          "note": "First 10 min very easy. Sunny, low 26°F: ride midday. Stop if the knee complains.",
           "alternative": {
             "exercise": "treadmill_easy_run",
             "duration_min": 30,

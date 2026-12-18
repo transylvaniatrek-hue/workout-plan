@@ -41,6 +41,22 @@ window.WO_DATA.restrictions = [
     ]
   },
   {
+    "id": "knee-copenhagen-2026-12",
+    "title": "No Copenhagen planks",
+    "source": "Jim (session note)",
+    "start": "2026-12-18",
+    "end": "2027-01-01",
+    "summary": "Right knee was uncomfortable under the bench pressure. Use side planks instead; review with the knee restriction.",
+    "rules": [
+      {
+        "action": "exclude",
+        "exercises": [
+          "copenhagen_plank"
+        ]
+      }
+    ]
+  },
+  {
     "id": "solo-barbell",
     "title": "Training alone",
     "source": "Jim",
