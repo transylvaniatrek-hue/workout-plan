@@ -489,7 +489,7 @@ window.WO_DATA.week = {
           "exercise": "treadmill_easy_run",
           "duration_min": 25,
           "intensity": "Easy: brisk walk 3–5 min, then talk-in-sentences pace (RPE 3–4)",
-          "note": "Skip if Friday was a treadmill run. Log heart rate."
+          "note": "Truly easy: slow down if breathing gets hard. Log heart rate."
         }
       ]
     }

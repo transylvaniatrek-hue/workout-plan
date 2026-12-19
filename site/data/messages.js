@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-18-ride-hr",
+    "date": "2026-12-18",
+    "text": "Nice first ride: 2.83 mi, 501 ft in 29 min. RPE 7 is harder than easy, so keep Saturday's run truly easy and log heart rate. Questions: your age and resting heart rate (for HR zones)? And did the knee feel normal after Thursday and today? Answer in your next Notes."
+  },
+  {
     "id": "2026-12-17-knee-copenhagen",
     "date": "2026-12-17",
     "text": "Good RDL: 145×8 with 3 in reserve. Copenhagen planks are off the plan until at least Jan 1 because of your knee. Friday's ride is on (sunny, 26°F morning); stop if the knee complains. Questions: did the knee feel normal after the session, and will you tell your PT? Answer in your next Notes."

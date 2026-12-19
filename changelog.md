@@ -2,6 +2,15 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2026-12-18 · nightly
+
+Reviewed: Fri Dec 18 (easy ride), the only day since the Dec 17 nightly. Done and saved: mountain bike on Grassy Road and Thrift Cove trails, 2.83 mi, 501 ft climb, 29 min moving (planned 50), average HR 150, session RPE 7 → session load ≈ 203 (7 × 29). RPE 7 is above the planned easy effort, so the ride was shorter and harder than prescribed; it is the week's only harder endurance session (cap 2). HR bands can't be computed yet (age and resting HR unknown). No pain noted; the open knee questions weren't answered. Spike ratio: rides aren't covered, and no runs, hikes or carries in the past 30 days, so Saturday's 25 min run is the first baseline (no ratio). Saturday is indoors (AssaultRunner), so no weather check was needed; no outdoor sessions remain this week. Lower-body floor (Mon, Thu) and core (Sun, Mon, Wed, Thu) still hold. Restrictions applied: knee (no deep knee bends), knee-copenhagen, Training alone, jim-dislikes.
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Sat Dec 19 | Easy run note | "Skip if Friday was a treadmill run" → "Truly easy: slow down if breathing gets hard" | Friday was a ride, so the run stays; Dec 18 ride logged RPE 7, so keep Saturday easy (intensity split 75–80% easy) and get a clean easy-effort HR baseline |
+| Sat Dec 19 | Duration | No change (25 min) | Find-your-weights week easy-run baseline |
+
 ## 2026-12-17 · nightly
 
 Reviewed: Thu Dec 17 (Lower B + carries), the only day since the Dec 16 nightly. Done and saved, session RPE 5; minutes not logged, so session load unknown (about 275 if the planned 55 min). RDL 65×10, 95×6, 145×4, top set 145×8 at RIR 3 → e1RM ≈ 184 lb (Epley); first RDL number. Circuit 3 rounds: single-leg RDL 45 right; sled push 215 lb ≈ 60 s easy (Jim started early, rest felt too long); farmer's carry 50 lb per hand × 40 s right (heaviest dumbbells); side plank 30 s right; cable woodchop 60 easy; Copenhagen plank swapped for a plank with knee drops because the right knee was uncomfortable with the pressure angle. Pain rule applied: Copenhagen plank excluded and flagged. Lower-body sessions this week: Mon (partial) and Thu, so the twice-a-week floor holds; core covered Sun, Mon, Wed, Thu. Farmer's carry was 3 × 40 s heavy short bouts, not a long hard carry; no grip work left this week anyway. No runs or long carries logged, so no spike ratio (Saturday's 25 min run is the first). NWS forecast for Brevard (api.weather.gov, GSP 50,59, read tonight): Thu Dec 17 0.01 in.; Fri Dec 18 PoP 0%, patchy fog then sunny, 0.00 in., high 47°F, morning low 26°F, no snow or ice; Sat Dec 19 PoP 0%, 0.00 in. Friday's ride passes every weather rule. Restrictions applied: knee (no deep knee bends), Training alone, jim-dislikes, new knee-copenhagen.
