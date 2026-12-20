@@ -39,21 +39,23 @@ When a restriction ends, move it to the history section below with a one-line ou
 
 ## Trends and observations
 
-- Program started 2026-12-13. Week 1 finds working weights; no trends yet.
-- 2026-12-13 Upper A (RPE 7, minutes not logged): bench 95×5, 110×3, top set 110×13 at RIR 3 (well past the 5–8 target; e1RM ≈ 158 lb Epley, likely an underestimate). Circuit, 3 rounds: one-arm DB row 35×12 easy; DB shoulder press 25×12 right; band-assisted pull-up (purple band) ×10 hard; face pull 80×15 right; EZ-bar curl 50×12 right; plank 30 s easy.
-- 2026-12-14 Lower A (RPE 4, minutes not logged): short on time before driving out of town, so skipped the RDL main lift (RDL weight still unknown). Circuit, 3 rounds: KB swing 35×15 easy; cable pull-through done, unrated (disliked); sled backward drag 180 lb × 30 s easy; suspension hamstring curl ×12 easy; single-leg calf raise 40×15 right; Pallof press 40 lb (Titan) ×10 right. No pain reported. Starting points for week 2: KB swing heavier than 35, sled drag above 180, hamstring curl harder variation or more reps.
-- 2026-12-16 Upper B + tests (RPE 6, minutes not logged; log row still "started", not saved): strict pull-ups 8; dead hang 85 s (not a true max: bored, low bar forced legs up). Overhead press 45×10, 65×5, 85×3, top set 85×8 at RIR 3 → e1RM ≈ 108 lb (Epley). Circuit, 3 rounds: chest-supported DB row 35×12 right; DB bench 48×12 easy; inverted row (barbell, not straps) ×10 right; cable lateral raise 30×12 hard; triceps pushdown 60×15 easy; dead bug ×10 easy holding 5 lb per hand (felt 10 lb was possible). Starting points for week 2: DB bench and pushdown heavier, lateral raise hold or lighter, dead bug with 10 lb; retest dead hang on a higher bar.
-- 2026-12-17 Lower B + carries (RPE 5, minutes not logged): RDL 65×10, 95×6, 145×4, top set 145×8 at RIR 3 → e1RM ≈ 184 lb (Epley). Circuit, 3 rounds: single-leg RDL 45 right; sled push 215 lb, about 60 s (started early because the rest felt too long) easy; farmer's carry 50 lb per hand × 40 s right (heaviest dumbbells he has); side plank 30 s right; cable woodchop 60 easy; Copenhagen plank replaced by plank with knee drops (knee discomfort). Starting points for week 2: RDL top set heavier; sled push heavier with shorter rests; farmer's carry progresses by time, or trap bar for more load.
-- 2026-12-18 Easy ride (planned 50 min easy): mountain bike, Grassy Road and Thrift Cove trails (Pisgah), 2.83 mi, 501 ft climb, 29 min moving, 5.9 mph, average HR 150, session RPE 7 → session load ≈ 203. Shorter and harder than planned (RPE 7 is not easy). First endurance session of the program. No knee comment. HR zones can't be set yet: age and resting HR unknown.
+- **Profile (2026-12-19):** male, 46 (47 on Dec 21); resting HR 59. HR max ≈ 175 (Tanaka, age 47). Easy 117–140 bpm, hard 158+ (Karvonen). Body weight not yet logged.
+- **Week 1 (Dec 13–19, find your weights):** 6 sessions (Upper A, Lower A without its main lift, Upper B + tests, Lower B, ride, run); Tue rest for travel. Lifting session minutes were never logged, so loads use planned minutes: weekly ≈ 1,430 (known: ride 203, run 75), monotony ≈ 1.7, strain ≈ 2,450.
+  - e1RM (Epley): bench 158 (110×13, RIR 3; underestimate), OHP 108 (85×8), RDL 184 (145×8). Tests: strict pull-ups 8; dead hang 85 s (low bar, not a max).
+  - Circuit starting points: one-arm row 35 easy; DB shoulder press 25×12 right; band pull-up (purple) ×10 hard; face pull 80×15; EZ curl 50×12; DB bench 48×12 easy; chest-supported row 35×12; cable lateral raise 30×12 hard; pushdown 60×15 easy; KB swing 35×15 easy; sled drag 180 easy, push 215 easy; farmer's 50/hand × 40 s right; woodchop 60 easy; Pallof 40 (Titan); calf raise 40×15.
+  - Hard sets (sets rated right/hard or RIR ≤ 3): under 10 for chest (1), quads (1.5), hamstrings (4), triceps (5), side delts (6.5); many circuit stations rated easy. Week 2 raises loads and moves main lifts to 3 work sets.
+  - Endurance: ride Dec 18, 29 min, HR 150 (78% reserve), RPE 7: harder than easy. Run Dec 19 (AssaultRunner), 25 min, 1.82 mi, HR 144 (73% reserve), RPE 3: just above the easy band. Longest run 25 min / 1.82 mi; longest carry 40 s; no hikes. These set the spike baselines.
+  - Knee: Copenhagen plank discomfort Dec 17; "felt fine" by Dec 19.
 
 ## Schedule
 
 - 2026-12-14: driving out of town; couldn't train Tue Dec 15. Back home and training in his home gym from Wed Dec 16.
+- Dec 25: planned rest day (Christmas).
 
 ## Open questions
 
-- (2026-12-17) Did the right knee feel normal after the session, and will Jim mention the Copenhagen discomfort to his PT? (Not answered in the Dec 18 note; asked again.)
-- (2026-12-18) Jim's age and resting heart rate, to set easy and hard heart-rate bands (Tanaka and Karvonen formulas).
+- (2026-12-17) Will Jim mention the Copenhagen-plank knee discomfort to his PT? (Knee "felt fine" on Dec 19; PT question still open.)
+- (2026-12-19) Weekly body weight (for carry and vest limits, protein target). CAP vest weight used on Dec 26. Holiday travel Dec 24–Jan 1? Please log session minutes on lifting days.
 
 ## Restriction history
 

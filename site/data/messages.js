@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-19-week2",
+    "date": "2026-12-19",
+    "text": "Solid week 1: bench 110×13, OHP 85×8, RDL 145×8, 8 pull-ups. Week 2 builds: 3 work sets per main lift, heavier circuits, easy cardio at HR 140 or lower. Ride Tuesday before the rain; Christmas is rest. Happy birthday Monday! Questions: your body weight, vest weight, and any holiday travel? Please log session minutes."
+  },
+  {
     "id": "2026-12-18-ride-hr",
     "date": "2026-12-18",
     "text": "Nice first ride: 2.83 mi, 501 ft in 29 min. RPE 7 is harder than easy, so keep Saturday's run truly easy and log heart rate. Questions: your age and resting heart rate (for HR zones)? And did the knee feel normal after Thursday and today? Answer in your next Notes."

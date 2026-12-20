@@ -2,6 +2,51 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2026-12-19 · weekly
+
+**Week 1 review (Dec 13–19, find your weights).** Logs read for all 7 days: 6 sessions done, Tue Dec 15 rest (travel). Sat Dec 19 easy run (AssaultRunner): 25 min, 1.82 mi, avg HR 144, RPE 3 → load 75. Jim answered: age 46 (47 on Dec 21), resting HR 59, knee "felt fine".
+- e1RM (Epley): bench 158 lb (110×13, RIR 3; likely low), OHP 108 (85×8, RIR 3), RDL 184 (145×8, RIR 3). Tests: pull-ups 8, dead hang 85 s (low bar, not a max).
+- HR bands (Tanaka max 175 at 47; Karvonen with resting 59): easy 117–140, hard 158+. Ride HR 150 (78% reserve) and run HR 144 (73%) were both a little above easy.
+- Session load: lifting minutes not logged, so planned minutes used: daily ≈ 350 / 200 / 0 / 330 / 275 / 203 / 75 → week ≈ 1,430, monotony ≈ 1.71, strain ≈ 2,450 (logged minutes only: 278).
+- Hard sets (right/hard or RIR ≤ 3, primary 1, secondary 0.5): glutes 10, abs 12.5, upper back 14, lats 9, obliques 7.5, biceps 7.5, side delts 6.5, front delts 6, rear delts 6, triceps 5, hamstrings 4, calves 3, quads 1.5, chest 1. Many circuit stations were rated easy, so they didn't count.
+- Spike baselines: longest run 25 min / 1.82 mi; longest carry 40 s (farmer's, 50 lb/hand); no hikes. Ride 29 min.
+- Block targets: set for week 5 (see `block-plan.md`); assumed weekly rate 2.5%, d = 0.6, n = 4.
+- Restrictions: none expired (knee and knee-copenhagen end Jan 1). Applied: knee, knee-copenhagen, Training alone, jim-dislikes.
+- NWS Brevard (api.weather.gov GSP 50,59, read tonight): Sun–Mon dry, sunny, highs 51–59°F; Tue 0.14 in. (PoP 19% by day, rain from evening); Wed 3.88 in. (PoP 93%); Thu 0.51 in. (PoP 85%); Fri 0.01 in., chance of light snow early, high 38°F; Sat dry, 48°F. No ice or snow accumulation.
+
+**Week 2 plan (Dec 20–26, build).**
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| All lifting days | Main lifts | One top set → 3 work sets of 6–8 at 2–3 RIR | Block week 2 is build; target-weight formula from week 1 e1RM; hard sets toward 10 |
+| Sun Dec 20 | Bench press | 3 × 6–8 at 125 lb | e1RM 158 / (1 + 8/30) = 125 (79%); Training alone: stop with 2+ reps left |
+| Sun Dec 20 | One-arm DB row | 35 → 40 lb | Rated easy at 12 reps: next dumbbell up |
+| Sun Dec 20 | Lat pulldown | Replaced by band-assisted pull-up (purple band), 8–10 | Dec 13: pulldown and face pull share the Weider; Jim's swap; rated hard, so same band |
+| Sun Dec 20 | DB shoulder press, face pull, EZ curl | Same weights, aim 1 more rep | Rated right at top of range once (2-for-2 not met yet) |
+| Sun Dec 20 | Plank | 30 → 40 s | Rated easy; core progresses by time first |
+| Mon Dec 21 | Main lift | RDL → trap bar deadlift (find, high handles, knee under 90°) | RDL is Thursday's lift; quads had 1.5 hard sets; trap bar is partial knee flexion, allowed with the knee caution |
+| Mon Dec 21 | Cable pull-through | Removed | jim-dislikes restriction |
+| Mon Dec 21 | KB swing | 35 → 44 lb (next bell) | Rated easy at 15 |
+| Mon Dec 21 | Sled backward drag | 180 → 205 lb | Rated easy; sled +1 plate |
+| Mon Dec 21 | Suspension hamstring curl | 12 → 12–15 reps | Rated easy; bodyweight: add reps first |
+| Mon Dec 21 | Calf raise, Pallof press | Same weights; Pallof on the Titan 40 lb, 10–12 | Rated right; Jim prefers the Titan |
+| Tue Dec 22 | Easy ride | 40 min, HR 140 or lower; alternative 25 min easy run | Dry until evening (0.14 in., PoP 19% by day); Dec 18 ride was RPE 7 / HR 150, so cap HR; Wed–Thu are rained out for riding |
+| Wed Dec 23 | Overhead press | 3 × 6–8 at 90 lb | e1RM 108 / 1.2 = 90 |
+| Wed Dec 23 | DB bench press | 48 → 50 lb | Rated easy; 50 is the heaviest dumbbell |
+| Wed Dec 23 | Cable lateral raise | 30 → 25 lb | Rated hard at 12 (0 RIR): reduce to reach 12–15 |
+| Wed Dec 23 | Triceps pushdown | 60 → 70 lb | Rated easy at 15 |
+| Wed Dec 23 | Dead bug | 5 → 10 lb per hand | Rated easy; Jim said 10 lb was possible |
+| Wed Dec 23 | Dead hang | Added, 3 × 30 s on the high bar | Grip endurance 1–2 times a week (intermittent hangs) |
+| Wed Dec 23 | Chest-supported row, inverted row | Same; aim 1 more rep | Rated right |
+| Thu Dec 24 | RDL | 3 × 6–8 at 155 lb | e1RM 184 / 1.2 = 153 → 155 |
+| Thu Dec 24 | Sled push | 215 → 240 lb, 30 s | Rated easy; +1 plate |
+| Thu Dec 24 | Cable woodchop | 60 → 70 lb | Rated easy |
+| Thu Dec 24 | Farmer's carry, single-leg RDL, side plank | No change (50 lb × 40 s; 45 lb; 30 s) | Rated right; carry done comfortably once (needs 2 before adding time); spike limit 44 s |
+| Thu Dec 24 | Copenhagen plank | Removed (no replacement station) | knee-copenhagen restriction; lateral core covered by side plank and carries |
+| Fri Dec 25 | Rest | Christmas rest day | Holiday; day after 0.51 in. rain rules out a ride |
+| Sat Dec 26 | Easy run | 25 min, HR 140 or lower (no time added) | One comfortable run so far (needs 2 before adding time); HR 144 was above the easy band |
+| Sat Dec 26 | Vest walk | Added 15 min, vest 20 lb or lighter | Load-carriage session every 7–14 days (none yet); body weight unknown, so start light |
+
 ## 2026-12-18 · nightly
 
 Reviewed: Fri Dec 18 (easy ride), the only day since the Dec 17 nightly. Done and saved: mountain bike on Grassy Road and Thrift Cove trails, 2.83 mi, 501 ft climb, 29 min moving (planned 50), average HR 150, session RPE 7 → session load ≈ 203 (7 × 29). RPE 7 is above the planned easy effort, so the ride was shorter and harder than prescribed; it is the week's only harder endurance session (cap 2). HR bands can't be computed yet (age and resting HR unknown). No pain noted; the open knee questions weren't answered. Spike ratio: rides aren't covered, and no runs, hikes or carries in the past 30 days, so Saturday's 25 min run is the first baseline (no ratio). Saturday is indoors (AssaultRunner), so no weather check was needed; no outdoor sessions remain this week. Lower-body floor (Mon, Thu) and core (Sun, Mon, Wed, Thu) still hold. Restrictions applied: knee (no deep knee bends), knee-copenhagen, Training alone, jim-dislikes.
