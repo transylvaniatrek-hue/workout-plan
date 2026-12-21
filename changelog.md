@@ -2,6 +2,16 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2026-12-20 · nightly
+
+Reviewed: Sun Dec 20 (Upper A), the only day since the Dec 19 weekly. Done and saved, session RPE 6; minutes not logged, so session load ≈ 330 at the planned 55 min. Bench press: 45×10, 95×5, 115×3, then 125×8, 8, 8 at RIR 2 → e1RM ≈ 158 lb (Epley, unchanged); top of the 6–8 range once, so the 2-for-2 rule isn't met yet. Circuit 3 rounds (reps not logged, target assumed): one-arm DB row 40 right; DB shoulder press 25 right; band-assisted pull-up (purple) right; face pull 80 right; EZ curl 50 hard; plank 40 s easy. Hard sets today: chest 3 (bench), upper back/lats/rear delts and biceps from 4 pulling stations at 3 sets each; plank didn't count (easy). No pain noted. Answers: body weight 160 lb (25% = 40 lb carry/vest ceiling; vest ≤ 20 lb on Sat is 12.5%), vest has adjustable inserts, traveling to Florida Dec 28–Jan 1 (driving both ways), hopes to sea kayak. None of today's stations recur later this week, so no load changes. Spike ratio: no runs, hikes or carries since Dec 19. Restrictions: none expired; applied knee, knee-copenhagen, Training alone, jim-dislikes. NWS Brevard (api.weather.gov GSP 50,59, updated 23:18 UTC tonight): Mon Dec 21 sunny, 0.00 in.; Tue Dec 22 PoP 22% by day, sunny then slight chance of light rain, 0.08 in., high 54°F, low 38°F, no thunderstorms or ice; Wed 3.43 in.; Thu 0.20 in. (PoP 63%). Tuesday's ride passes every weather rule (day before 0.00 in.). Thu and Sat sessions are indoors.
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Tue Dec 22 | Ride note | "Dry and 53°F; rain arrives in the evening" → "Sunny, 54°F; light rain possible late" | NWS forecast tonight (PoP 22% by day, 0.08 in.) |
+| Mon Dec 21 – Sat Dec 26 | Exercises and weights | No changes | Today's stations don't recur this week; bench needs a second 8-rep session before adding load |
+| Standing (coach notes) | Profile and schedule | Body weight 160 lb; vest adjustable; Florida trip Dec 28–Jan 1 | Dec 20 note |
+
 ## 2026-12-19 · weekly
 
 **Week 1 review (Dec 13–19, find your weights).** Logs read for all 7 days: 6 sessions done, Tue Dec 15 rest (travel). Sat Dec 19 easy run (AssaultRunner): 25 min, 1.82 mi, avg HR 144, RPE 3 → load 75. Jim answered: age 46 (47 on Dec 21), resting HR 59, knee "felt fine".

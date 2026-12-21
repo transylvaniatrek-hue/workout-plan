@@ -30,6 +30,7 @@ When a restriction ends, move it to the history section below with a one-line ou
 - No sandbag. The slam ball is too light for bear-hug carries; use the goblet carry or Zercher carry instead.
 - No indoor bike. Mountain biking is outdoor only and depends on the weather.
 - Cable stations in one circuit must use different machines (2026-12-13: lat pulldown and face pull ended up on the same machine, so Jim swapped lat pulldown for band-assisted pull-ups). Weider Pro 575 = lat bar, low row, triceps rope/bar; Titan = dual pulleys. Name the machine in the station note.
+- Weighted vest has removable inserts, so its weight is adjustable (2026-12-20).
 - Jim also has a purple band (about 25–80 lb assistance), not on the equipment list; he uses it for band-assisted pull-ups (foot in band).
 
 ## Injury and health history
@@ -39,23 +40,26 @@ When a restriction ends, move it to the history section below with a one-line ou
 
 ## Trends and observations
 
-- **Profile (2026-12-19):** male, 46 (47 on Dec 21); resting HR 59. HR max ≈ 175 (Tanaka, age 47). Easy 117–140 bpm, hard 158+ (Karvonen). Body weight not yet logged.
+- **Profile (2026-12-19):** male, 46 (47 on Dec 21); resting HR 59. HR max ≈ 175 (Tanaka, age 47). Easy 117–140 bpm, hard 158+ (Karvonen). Body weight 160 lb (72.6 kg, 2026-12-20): 25% for carries/vest ≈ 40 lb; protein ≈ 116 g/day (1.6 g/kg).
 - **Week 1 (Dec 13–19, find your weights):** 6 sessions (Upper A, Lower A without its main lift, Upper B + tests, Lower B, ride, run); Tue rest for travel. Lifting session minutes were never logged, so loads use planned minutes: weekly ≈ 1,430 (known: ride 203, run 75), monotony ≈ 1.7, strain ≈ 2,450.
   - e1RM (Epley): bench 158 (110×13, RIR 3; underestimate), OHP 108 (85×8), RDL 184 (145×8). Tests: strict pull-ups 8; dead hang 85 s (low bar, not a max).
   - Circuit starting points: one-arm row 35 easy; DB shoulder press 25×12 right; band pull-up (purple) ×10 hard; face pull 80×15; EZ curl 50×12; DB bench 48×12 easy; chest-supported row 35×12; cable lateral raise 30×12 hard; pushdown 60×15 easy; KB swing 35×15 easy; sled drag 180 easy, push 215 easy; farmer's 50/hand × 40 s right; woodchop 60 easy; Pallof 40 (Titan); calf raise 40×15.
   - Hard sets (sets rated right/hard or RIR ≤ 3): under 10 for chest (1), quads (1.5), hamstrings (4), triceps (5), side delts (6.5); many circuit stations rated easy. Week 2 raises loads and moves main lifts to 3 work sets.
   - Endurance: ride Dec 18, 29 min, HR 150 (78% reserve), RPE 7: harder than easy. Run Dec 19 (AssaultRunner), 25 min, 1.82 mi, HR 144 (73% reserve), RPE 3: just above the easy band. Longest run 25 min / 1.82 mi; longest carry 40 s; no hikes. These set the spike baselines.
   - Knee: Copenhagen plank discomfort Dec 17; "felt fine" by Dec 19.
+- **Week 2, Sun Dec 20 (Upper A):** bench 125×8, 8, 8 (RIR 2 on the last) → e1RM ≈ 158 (Epley), top of the 6–8 range once (2-for-2 not met yet). Circuit 3 rounds: one-arm row 40 right; DB shoulder press 25 right; band pull-up (purple) right; face pull 80 right; EZ curl 50 hard; plank 40 s easy. Reps not logged (target reps assumed). Session RPE 6; minutes not logged (≈ 330 at planned 55).
 
 ## Schedule
 
 - 2026-12-14: driving out of town; couldn't train Tue Dec 15. Back home and training in his home gym from Wed Dec 16.
 - Dec 25: planned rest day (Christmas).
+- Holiday travel: driving to Florida Mon Dec 28, driving back Fri Jan 1 (2026-12-20). Home gym not available Dec 28–Jan 1; Jim will report what equipment he has there. Hopes to sea kayak at least once while away. Plan week 3 around the two driving days.
 
 ## Open questions
 
 - (2026-12-17) Will Jim mention the Copenhagen-plank knee discomfort to his PT? (Knee "felt fine" on Dec 19; PT question still open.)
-- (2026-12-19) Weekly body weight (for carry and vest limits, protein target). CAP vest weight used on Dec 26. Holiday travel Dec 24–Jan 1? Please log session minutes on lifting days.
+- (2026-12-19) Please log session minutes on lifting days (still missing on Dec 20). Body weight, vest and travel answered Dec 20.
+- (2026-12-20) What workout options are available in Florida (Jim will report on arrival)? Weekly body weight from now on.
 
 ## Restriction history
 

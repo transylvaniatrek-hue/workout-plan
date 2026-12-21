@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-20-bench-travel",
+    "date": "2026-12-20",
+    "text": "Strong bench: 125×8 on all three work sets with 2 left. Hit 8s again next Sunday and the weight goes up. Thanks for the answers: 160 lb, Florida Dec 28–Jan 1; next week will be planned around the drives and kayaking. Saturday's vest walk: 15–20 lb of inserts. Please log session minutes. Happy birthday tomorrow!"
+  },
+  {
     "id": "2026-12-19-week2",
     "date": "2026-12-19",
     "text": "Solid week 1: bench 110×13, OHP 85×8, RDL 145×8, 8 pull-ups. Week 2 builds: 3 work sets per main lift, heavier circuits, easy cardio at HR 140 or lower. Ride Tuesday before the rain; Christmas is rest. Happy birthday Monday! Questions: your body weight, vest weight, and any holiday travel? Please log session minutes."
