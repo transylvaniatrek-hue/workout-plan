@@ -31,6 +31,8 @@ When a restriction ends, move it to the history section below with a one-line ou
 - No indoor bike. Mountain biking is outdoor only and depends on the weather.
 - Cable stations in one circuit must use different machines (2026-12-13: lat pulldown and face pull ended up on the same machine, so Jim swapped lat pulldown for band-assisted pull-ups). Weider Pro 575 = lat bar, low row, triceps rope/bar; Titan = dual pulleys. Name the machine in the station note.
 - Weighted vest has removable inserts, so its weight is adjustable (2026-12-20).
+- Heaviest kettlebell is 45 lb (2026-12-21). KB swing at 45 was rated easy at 12–15: progress swings by reps or time, or use a different hinge for load.
+- The suspension-strap (hamstring curl) area is sometimes in use by someone else (2026-12-21); have a no-strap hamstring option ready (e.g. single-leg glute bridge, RDL variation).
 - Jim also has a purple band (about 25–80 lb assistance), not on the equipment list; he uses it for band-assisted pull-ups (foot in band).
 
 ## Injury and health history
@@ -49,6 +51,8 @@ When a restriction ends, move it to the history section below with a one-line ou
   - Knee: Copenhagen plank discomfort Dec 17; "felt fine" by Dec 19.
 - **Week 2, Sun Dec 20 (Upper A):** bench 125×8, 8, 8 (RIR 2 on the last) → e1RM ≈ 158 (Epley), top of the 6–8 range once (2-for-2 not met yet). Circuit 3 rounds: one-arm row 40 right; DB shoulder press 25 right; band pull-up (purple) right; face pull 80 right; EZ curl 50 hard; plank 40 s easy. Reps not logged (target reps assumed). Session RPE 6; minutes not logged (≈ 330 at planned 55).
 
+- **Week 2, Mon Dec 21 (Lower A):** trap bar deadlift (high handles) ramp 45×8, 135×5, 185×3, top set 185×8 at RIR 3 → e1RM ≈ 234 lb (Epley); first trap bar number. Circuit 3 rounds: KB swing 40 then 45 (heaviest bell) easy; sled backward drag 205 → 315 by round 3, right; suspension hamstring curl not done (area in use; ran short treadmill bouts instead); calf raise 40 right; Pallof 40 right. Session RPE 6; minutes not logged (≈ 330 at planned 55). Hamstring hard sets this week are lower because the curl was missed.
+
 ## Schedule
 
 - 2026-12-14: driving out of town; couldn't train Tue Dec 15. Back home and training in his home gym from Wed Dec 16.
@@ -58,7 +62,7 @@ When a restriction ends, move it to the history section below with a one-line ou
 ## Open questions
 
 - (2026-12-17) Will Jim mention the Copenhagen-plank knee discomfort to his PT? (Knee "felt fine" on Dec 19; PT question still open.)
-- (2026-12-19) Please log session minutes on lifting days (still missing on Dec 20). Body weight, vest and travel answered Dec 20.
+- (2026-12-19) Please log session minutes on lifting days (still missing on Dec 20 and Dec 21). Body weight, vest and travel answered Dec 20.
 - (2026-12-20) What workout options are available in Florida (Jim will report on arrival)? Weekly body weight from now on.
 
 ## Restriction history

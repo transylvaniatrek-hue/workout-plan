@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-21-trap-bar",
+    "date": "2026-12-21",
+    "text": "Happy birthday! Trap bar found: 185×8 with 3 left, so about 234 lb estimated max. Noted the 45 lb kettlebell is your heaviest. Tuesday's ride is on: sunny, 55°F, rain tonight, so ride by mid-afternoon and keep HR at 140 or lower. Please log session minutes in your next report."
+  },
+  {
     "id": "2026-12-20-bench-travel",
     "date": "2026-12-20",
     "text": "Strong bench: 125×8 on all three work sets with 2 left. Hit 8s again next Sunday and the weight goes up. Thanks for the answers: 160 lb, Florida Dec 28–Jan 1; next week will be planned around the drives and kayaking. Saturday's vest walk: 15–20 lb of inserts. Please log session minutes. Happy birthday tomorrow!"

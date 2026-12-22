@@ -244,7 +244,7 @@ window.WO_DATA.week = {
           "exercise": "mtb_endurance_ride",
           "duration_min": 40,
           "intensity": "Easy: heart rate 140 or lower; walk steep climbs",
-          "note": "Sunny, 54°F; light rain possible late, so ride by early afternoon.",
+          "note": "Sunny, 55°F; rain arrives tonight, so ride by mid-afternoon.",
           "alternative": {
             "exercise": "treadmill_easy_run",
             "duration_min": 25,
