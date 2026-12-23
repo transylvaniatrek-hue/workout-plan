@@ -53,6 +53,8 @@ When a restriction ends, move it to the history section below with a one-line ou
 
 - **Week 2, Mon Dec 21 (Lower A):** trap bar deadlift (high handles) ramp 45×8, 135×5, 185×3, top set 185×8 at RIR 3 → e1RM ≈ 234 lb (Epley); first trap bar number. Circuit 3 rounds: KB swing 40 then 45 (heaviest bell) easy; sled backward drag 205 → 315 by round 3, right; suspension hamstring curl not done (area in use; ran short treadmill bouts instead); calf raise 40 right; Pallof 40 right. Session RPE 6; minutes not logged (≈ 330 at planned 55). Hamstring hard sets this week are lower because the curl was missed.
 
+- **Week 2, Tue Dec 22 (planned easy ride):** busy in town and dark by the time he was free, so he ran on the treadmill instead: 40 min, 2.45 mi, avg HR 137 (easy band), RPE 5, session load 200. Spike ratio 1.60 by time (1.35 by distance) vs the Dec 19 run, above the 1.10 limit: flagged. New longest run in 30 days: 40 min / 2.45 mi. Short daylight on weekdays can push rides to the treadmill.
+
 ## Schedule
 
 - 2026-12-14: driving out of town; couldn't train Tue Dec 15. Back home and training in his home gym from Wed Dec 16.

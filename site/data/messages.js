@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-22-treadmill-spike",
+    "date": "2026-12-22",
+    "text": "Good call moving to the treadmill when it got dark, and HR 137 is right in your easy zone. One flag: 40 min is 60% longer than your previous longest run (25 min); the safety rule is jumps of 10% or less. Saturday stays at 25 min. Thanks for logging minutes; please keep doing it on lifting days too."
+  },
+  {
     "id": "2026-12-21-trap-bar",
     "date": "2026-12-21",
     "text": "Happy birthday! Trap bar found: 185×8 with 3 left, so about 234 lb estimated max. Noted the 45 lb kettlebell is your heaviest. Tuesday's ride is on: sunny, 55°F, rain tonight, so ride by mid-afternoon and keep HR at 140 or lower. Please log session minutes in your next report."
