@@ -21,6 +21,7 @@ When a restriction ends, move it to the history section below with a one-line ou
 - Likes the full-screen circuit timer. Set rounds, work and rest times, and sides per workout in the plan file.
 - Rescue calls can replace or cancel a session; these show up in the log as other activities or skipped days.
 - Doesn't want cable pull-throughs again (2026-12-14); excluded by the standing "jim-dislikes" restriction. Use kb_swing or hip_thrust instead.
+- Session minutes (2026-12-23): when Jim doesn't enter minutes, use the plan's total suggested time (`est_minutes`) for that day. He follows the plan's main-lift and circuit timings.
 - Prefers the Pallof press on the Titan cable (40 lb on 2026-12-14) over the band. Program it as a cable station on the Titan.
 - Would rather not set up the suspension straps for inverted rows; on 2026-12-16 he used a low bar in the rack instead. Program `barbell_inverted_row` rather than `suspension_inverted_row`.
 
@@ -33,6 +34,7 @@ When a restriction ends, move it to the history section below with a one-line ou
 - Weighted vest has removable inserts, so its weight is adjustable (2026-12-20).
 - Heaviest kettlebell is 45 lb (2026-12-21). KB swing at 45 was rated easy at 12–15: progress swings by reps or time, or use a different hinge for load.
 - The suspension-strap (hamstring curl) area is sometimes in use by someone else (2026-12-21); have a no-strap hamstring option ready (e.g. single-leg glute bridge, RDL variation).
+- Titan Functional Trainer weights go in 10 lb steps only (2026-12-23): program Titan stations at multiples of 10 lb (e.g. lateral raise 30, not 25).
 - Jim also has a purple band (about 25–80 lb assistance), not on the equipment list; he uses it for band-assisted pull-ups (foot in band).
 
 ## Injury and health history
@@ -55,6 +57,8 @@ When a restriction ends, move it to the history section below with a one-line ou
 
 - **Week 2, Tue Dec 22 (planned easy ride):** busy in town and dark by the time he was free, so he ran on the treadmill instead: 40 min, 2.45 mi, avg HR 137 (easy band), RPE 5, session load 200. Spike ratio 1.60 by time (1.35 by distance) vs the Dec 19 run, above the 1.10 limit: flagged. New longest run in 30 days: 40 min / 2.45 mi. Short daylight on weekdays can push rides to the treadmill.
 
+- **Week 2, Wed Dec 23 (Upper B):** overhead press 3 × 8 at RIR 1 (weights not logged; planned 90 lb assumed) → e1RM ≈ 114 lb (Epley); top of range once, but RIR 1 is below the 2–3 target. Circuit 3 rounds: chest-supported row 35 right; DB bench 50 right; inverted row right; cable lateral raise 25 → 30 (Titan steps of 10) right; triceps pushdown 70 easy (20 reps in the last round; 40 s felt long for this station); dead hang 30 s right; dead bug 10 lb right. Session RPE 5, minutes not entered → planned 60, load 300.
+
 ## Schedule
 
 - 2026-12-14: driving out of town; couldn't train Tue Dec 15. Back home and training in his home gym from Wed Dec 16.
@@ -64,7 +68,7 @@ When a restriction ends, move it to the history section below with a one-line ou
 ## Open questions
 
 - (2026-12-17) Will Jim mention the Copenhagen-plank knee discomfort to his PT? (Knee "felt fine" on Dec 19; PT question still open.)
-- (2026-12-19) Please log session minutes on lifting days (still missing on Dec 20 and Dec 21). Body weight, vest and travel answered Dec 20.
+- (2026-12-19) Session minutes: resolved 2026-12-23 (use the plan's total time when not entered). Body weight, vest and travel answered Dec 20.
 - (2026-12-20) What workout options are available in Florida (Jim will report on arrival)? Weekly body weight from now on.
 
 ## Restriction history

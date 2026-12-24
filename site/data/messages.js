@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-23-ohp-titan",
+    "date": "2026-12-23",
+    "text": "Good press day: 3 × 8 on the overhead press, est. max up to about 114 lb. You logged 1 rep left; aim to stop with 2–3 left on main lifts. Noted: the Titan goes in 10 lb steps, and the plan's total time is used when you don't enter minutes. Thursday is unchanged. Merry Christmas!"
+  },
+  {
     "id": "2026-12-22-treadmill-spike",
     "date": "2026-12-22",
     "text": "Good call moving to the treadmill when it got dark, and HR 137 is right in your easy zone. One flag: 40 min is 60% longer than your previous longest run (25 min); the safety rule is jumps of 10% or less. Saturday stays at 25 min. Thanks for logging minutes; please keep doing it on lifting days too."
