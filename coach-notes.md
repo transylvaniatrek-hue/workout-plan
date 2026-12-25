@@ -35,6 +35,9 @@ When a restriction ends, move it to the history section below with a one-line ou
 - Heaviest kettlebell is 45 lb (2026-12-21). KB swing at 45 was rated easy at 12–15: progress swings by reps or time, or use a different hinge for load.
 - The suspension-strap (hamstring curl) area is sometimes in use by someone else (2026-12-21); have a no-strap hamstring option ready (e.g. single-leg glute bridge, RDL variation).
 - Titan Functional Trainer weights go in 10 lb steps only (2026-12-23): program Titan stations at multiples of 10 lb (e.g. lateral raise 30, not 25).
+- Sled push (2026-12-24): about 260 lb is near the limit; heavier and his shoes slip. Progress the sled by time or distance, not load (he did 60 s on Dec 24).
+- Single-leg RDL (2026-12-24): 45 lb is the heaviest he has for it and was easy; progress by reps (or a slower lowering), not load.
+- Cable woodchop (2026-12-24): 60 lb on the Titan is his good-form weight (70 was too heavy for form).
 - Jim also has a purple band (about 25–80 lb assistance), not on the equipment list; he uses it for band-assisted pull-ups (foot in band).
 
 ## Injury and health history
@@ -58,6 +61,8 @@ When a restriction ends, move it to the history section below with a one-line ou
 - **Week 2, Tue Dec 22 (planned easy ride):** busy in town and dark by the time he was free, so he ran on the treadmill instead: 40 min, 2.45 mi, avg HR 137 (easy band), RPE 5, session load 200. Spike ratio 1.60 by time (1.35 by distance) vs the Dec 19 run, above the 1.10 limit: flagged. New longest run in 30 days: 40 min / 2.45 mi. Short daylight on weekdays can push rides to the treadmill.
 
 - **Week 2, Wed Dec 23 (Upper B):** overhead press 3 × 8 at RIR 1 (weights not logged; planned 90 lb assumed) → e1RM ≈ 114 lb (Epley); top of range once, but RIR 1 is below the 2–3 target. Circuit 3 rounds: chest-supported row 35 right; DB bench 50 right; inverted row right; cable lateral raise 25 → 30 (Titan steps of 10) right; triceps pushdown 70 easy (20 reps in the last round; 40 s felt long for this station); dead hang 30 s right; dead bug 10 lb right. Session RPE 5, minutes not entered → planned 60, load 300.
+
+- **Week 2, Thu Dec 24 (Lower B + carries):** RDL 3 × 8 at RIR 3 (weights not logged; planned 155 assumed) → e1RM ≈ 196 lb (Epley); top of range once. Circuit 3 rounds: single-leg RDL 45 easy; sled push 240 → 260 easy, 60 s per bout; farmer's 50/hand × 40 s right; side plank 30 s right; woodchop 70 → 60 (form) right. Session RPE 5, minutes not entered → planned 55, load 275. Hamstrings only ≈ 4 hard sets this week.
 
 ## Schedule
 

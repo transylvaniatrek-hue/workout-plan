@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-24-rdl-sled",
+    "date": "2026-12-24",
+    "text": "Nice RDL day: 3 × 8 with 3 left, est. max up to about 196 lb. Good calls on the woodchop (60 lb for form) and the longer sled push. From now on the sled gets more time and the single-leg RDL more reps instead of more weight. Rest up tomorrow. Merry Christmas!"
+  },
+  {
     "id": "2026-12-23-ohp-titan",
     "date": "2026-12-23",
     "text": "Good press day: 3 × 8 on the overhead press, est. max up to about 114 lb. You logged 1 rep left; aim to stop with 2–3 left on main lifts. Noted: the Titan goes in 10 lb steps, and the plan's total time is used when you don't enter minutes. Thursday is unchanged. Merry Christmas!"
