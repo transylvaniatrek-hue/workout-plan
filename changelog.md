@@ -2,6 +2,14 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2026-12-25 · nightly
+
+Reviewed: Fri Dec 25, the only day since the Dec 24 nightly. Planned full rest (Christmas). No log row, which is expected for a rest day, so nothing was missed. No new notes about pain, PT, schedule or equipment. Session load 0; week so far still ≈ 1,435 (Sun 330, Mon 330, Tue 200, Wed 300, Thu 275). No hard sets today, so the weekly totals are unchanged (hamstrings ≈ 4, still flagged for the weekly planner). Saturday spike check: 25 min run against the 30-day longest of 40 min (0.63), well under 1.10; vest walk ≤ 20 lb = 12.5% of 160 lb body weight, under the 25% ceiling. Restrictions: none expired (knee and knee-copenhagen end Jan 1); applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: Saturday's run and vest walk are on the treadmill and there are no outdoor sessions left this week, so no forecast check was needed.
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Sat Dec 26 | Exercises and weights | No changes | Rest day logged nothing new; Saturday's run and vest walk are within the spike and load limits |
+
 ## 2026-12-24 · nightly
 
 Reviewed: Thu Dec 24 (Lower B + carries), the only day since the Dec 23 nightly. Done and saved, session RPE 5; minutes not entered, so the plan's 55 min is used → session load 275. RDL: ramp 10/6/4, then 3 × 8 at RIR 3 (weights not logged; planned 155 lb assumed) → e1RM ≈ 196 lb (Epley, up from 184). Top of the 6–8 range once (2-for-2 not met yet). Circuit 3 rounds (reps not logged, targets assumed): single-leg RDL 45 easy (Jim's heaviest for this lift); sled push 240 → 260 lb, easy, done for a full 60 s (transition + work); shoes slip at much more weight; farmer's carry 50/hand × 40 s right; side plank 30 s right; cable woodchop 70 → 60 lb (Titan) to keep good form, right. Hard sets today: RDL 3 (hamstrings, glutes 3; spinal erectors, grip 1.5); farmer's carry 3 (grip, traps 3; abs, glutes, quads 1.5); side plank 3 and woodchop 3 (obliques 6; abs 3; glutes 3; front delts 1.5); single-leg RDL and sled push easy, so not counted. Hamstrings this week ≈ 4 hard sets (trap bar 1 + RDL 3) because Monday's curl was missed and the single-leg RDL was easy: flagged for the weekly planner. No pain noted. Week so far ≈ 330 + 330 + 200 + 300 + 275 = 1,435. Carry spike: farmer's 40 s equals the 40 s baseline (1.00). None of today's exercises recur this week (Fri rest, Sat treadmill run + vest walk). Restrictions: none expired; applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: no outdoor sessions left this week, so no forecast check was needed.
