@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-26-week3",
+    "date": "2026-12-26",
+    "text": "Strong week 2: all sessions done; est. maxes bench 158, trap bar 234, OHP 114, RDL 196. Week 3 fits the trip: lift Sun and Sat at home, bodyweight circuits and a 30 min easy run in Florida, rest on driving days. Safe travels! Questions: your body weight, and has your PT confirmed the knee limit ends Jan 1?"
+  },
+  {
     "id": "2026-12-24-rdl-sled",
     "date": "2026-12-24",
     "text": "Nice RDL day: 3 × 8 with 3 left, est. max up to about 196 lb. Good calls on the woodchop (60 lb for form) and the longer sled push. From now on the sled gets more time and the single-leg RDL more reps instead of more weight. Rest up tomorrow. Merry Christmas!"

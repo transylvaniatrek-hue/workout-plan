@@ -2,6 +2,38 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2026-12-26 · weekly
+
+**Week 2 review (Dec 20–26, build).** Logs read for all 7 days: 6 sessions done, Fri Dec 25 rest (Christmas, no row as planned). Sat Dec 26: treadmill-plan run done as 25 min / 1.84 mi, avg HR 120, then vest walk outdoors 15 min / 0.7 mi with 20 lb, HR 91; RPE 5; minutes not entered → plan's 45 min → load 225. Jim: "felt good", could have carried more in the vest. No pain or PT notes this week.
+- e1RM (Epley): bench 158 (125×8×3, RIR 2), trap bar 234 (185×8, RIR 3), OHP 114 (90×8×3, RIR 1), RDL 196 (155×8×3, RIR 3). Each main lift at the top of 6–8 once; 2-for-2 not met yet.
+- Session load: 330 / 330 / 200 / 300 / 275 / 0 / 225 → week ≈ 1,660 (week 1 ≈ 1,430), monotony ≈ 2.21, strain ≈ 3,670.
+- Hard sets (right/hard or RIR ≤ 3; primary 1, secondary 0.5): upper back 18, abs 13.5, triceps 12, lats 12, front delts 10.5, obliques 10.5, glutes 10, biceps 9, grip 8, rear delts 7.5, side delts 7.5, chest 6, quads 5.5, calves 4.5, hamstrings 4. Easy stations (KB swing, single-leg RDL, sled push, pushdown, plank) not counted.
+- Spike: 30-day longest run 40 min / 2.45 mi (Dec 22, ratio 1.60, flagged then); Dec 26 run 0.63. First vest walk sets the load-carriage baseline (15 min, 20 lb = 12.5% of 160 lb). Longest carry 40 s.
+- Block targets: OHP (114) and RDL (196) reached; bench 158 vs 167; trap bar target set at 245 (n = 3, d = 0.6, 2.5%/wk); easy-run target reached (25 min at HR 120).
+- Restrictions: none expired (knee and knee-copenhagen end Jan 1). Applied: knee, knee-copenhagen, Training alone, jim-dislikes. Knee-flexion work comes back in week 4 per the block plan.
+- NWS Brevard (api.weather.gov GSP 50,59, updated 22:43 UTC tonight): Sun Dec 27 0.32 in., PoP 100%, high 38°F; Mon–Sat dry (0.00 in., PoP ≤ 5%), sunny, highs 43–52°F, lows 22–32°F; no snow or ice. Jim is in Florida Tue–Thu, so no outdoor Brevard sessions are planned; Sun and Sat are indoors.
+
+**Week 3 plan (Dec 27 – Jan 2, build, travel week).**
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Week | Structure | Full body at home Sun and Sat; Mon and Fri rest; Tue and Thu bodyweight circuits; Wed easy run | Florida trip Dec 28–Jan 1 (coach notes); equipment there unknown, so bodyweight only; 2 sessions per muscle group kept by pairing home and travel days |
+| Sun Dec 27 | Bench press | Same 3 × 6–8 at 125 lb | 8, 8, 8 at RIR 2 once; second time at the top earns the increase (2-for-2) |
+| Sun Dec 27 | Sled backward drag | Same 315 lb, 30 s | Rated right; moved here for quads (5.5 hard sets) |
+| Sun Dec 27 | Single-leg RDL | Same 45 lb; 8–10 → 10–12 reps per side | Rated easy at Jim's heaviest weight: progress by reps (Dec 24 note); hamstrings at 4 hard sets |
+| Sun Dec 27 | One-arm row, DB shoulder press, face pull, Pallof | Same weights (40, 25, 80, 40) | Rated right; reps not logged, so aim for 1 more rep |
+| Sun Dec 27 | EZ curl, band pull-up, plank | Not this week | Travel week trims accessories; biceps and lats covered by rows (9 and 12 hard sets) |
+| Tue Dec 29 | Travel circuit A | Push-up, single-leg glute bridge, pike push-up, superman, side plank 30 s, dead bug; 4 rounds, 40 s on, 15 s between, 60 s between rounds | Bodyweight conditioning circuit (circuit-only allowed); chest (6) and hamstrings (4) under 10; core 2–3 times a week |
+| Wed Dec 30 | Easy run | 25 → 30 min outdoors, HR 140 or lower; kayaking may replace it | Two comfortable easy runs (Dec 22, Dec 26): add time; spike 30/40 = 0.75 |
+| Thu Dec 31 | Travel circuit B | Decline push-up, single-leg glute bridge, close-grip push-up, bear crawl, hollow hold, reverse crunch; same timer | Second push and glute session of the week; flexion and anti-extension core; bear crawl is partial knee flexion (caution) |
+| Sat Jan 2 | Trap bar deadlift | 1 top set → 3 × 6–8 at 185 lb | e1RM 234 / (1 + 8/30) = 185; one variable (sets); knee kept under 90° until week 4 |
+| Sat Jan 2 | Sled push | 30 → 60 s at 260 lb | Load at its limit (shoes slip); progress by time; Jim already pushed 60 s on Dec 24 |
+| Sat Jan 2 | Farmer's carry | 40 → 44 s at 50 lb/hand | Done comfortably twice (Dec 17, Dec 24): add time first; spike limit 1.10 × 40 s |
+| Sat Jan 2 | DB bench, chest-supported row, cable lateral raise, dead bug | Same (50, 35, 30 Titan, 10) | Rated right; 50 is the heaviest dumbbell; Titan in 10 lb steps |
+| Week | Vest walk | Not this week | Done Dec 26; next due by Jan 9 (every 7–14 days); goes up to 25 lb in week 4 |
+| Week | Ride | None | Away Tue–Thu; Sun 0.32 in. rain; Sat is the lifting day |
+| Week | OHP, RDL | Not this week | Two full-body days only; return in week 4 (OHP: aim for RIR 2–3, not 1) |
+
 ## 2026-12-25 · nightly
 
 Reviewed: Fri Dec 25, the only day since the Dec 24 nightly. Planned full rest (Christmas). No log row, which is expected for a rest day, so nothing was missed. No new notes about pain, PT, schedule or equipment. Session load 0; week so far still ≈ 1,435 (Sun 330, Mon 330, Tue 200, Wed 300, Thu 275). No hard sets today, so the weekly totals are unchanged (hamstrings ≈ 4, still flagged for the weekly planner). Saturday spike check: 25 min run against the 30-day longest of 40 min (0.63), well under 1.10; vest walk ≤ 20 lb = 12.5% of 160 lb body weight, under the 25% ceiling. Restrictions: none expired (knee and knee-copenhagen end Jan 1); applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: Saturday's run and vest walk are on the treadmill and there are no outdoor sessions left this week, so no forecast check was needed.

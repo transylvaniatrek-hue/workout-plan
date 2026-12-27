@@ -48,33 +48,26 @@ When a restriction ends, move it to the history section below with a one-line ou
 ## Trends and observations
 
 - **Profile (2026-12-19):** male, 46 (47 on Dec 21); resting HR 59. HR max ≈ 175 (Tanaka, age 47). Easy 117–140 bpm, hard 158+ (Karvonen). Body weight 160 lb (72.6 kg, 2026-12-20): 25% for carries/vest ≈ 40 lb; protein ≈ 116 g/day (1.6 g/kg).
-- **Week 1 (Dec 13–19, find your weights):** 6 sessions (Upper A, Lower A without its main lift, Upper B + tests, Lower B, ride, run); Tue rest for travel. Lifting session minutes were never logged, so loads use planned minutes: weekly ≈ 1,430 (known: ride 203, run 75), monotony ≈ 1.7, strain ≈ 2,450.
-  - e1RM (Epley): bench 158 (110×13, RIR 3; underestimate), OHP 108 (85×8), RDL 184 (145×8). Tests: strict pull-ups 8; dead hang 85 s (low bar, not a max).
-  - Circuit starting points: one-arm row 35 easy; DB shoulder press 25×12 right; band pull-up (purple) ×10 hard; face pull 80×15; EZ curl 50×12; DB bench 48×12 easy; chest-supported row 35×12; cable lateral raise 30×12 hard; pushdown 60×15 easy; KB swing 35×15 easy; sled drag 180 easy, push 215 easy; farmer's 50/hand × 40 s right; woodchop 60 easy; Pallof 40 (Titan); calf raise 40×15.
-  - Hard sets (sets rated right/hard or RIR ≤ 3): under 10 for chest (1), quads (1.5), hamstrings (4), triceps (5), side delts (6.5); many circuit stations rated easy. Week 2 raises loads and moves main lifts to 3 work sets.
-  - Endurance: ride Dec 18, 29 min, HR 150 (78% reserve), RPE 7: harder than easy. Run Dec 19 (AssaultRunner), 25 min, 1.82 mi, HR 144 (73% reserve), RPE 3: just above the easy band. Longest run 25 min / 1.82 mi; longest carry 40 s; no hikes. These set the spike baselines.
-  - Knee: Copenhagen plank discomfort Dec 17; "felt fine" by Dec 19.
-- **Week 2, Sun Dec 20 (Upper A):** bench 125×8, 8, 8 (RIR 2 on the last) → e1RM ≈ 158 (Epley), top of the 6–8 range once (2-for-2 not met yet). Circuit 3 rounds: one-arm row 40 right; DB shoulder press 25 right; band pull-up (purple) right; face pull 80 right; EZ curl 50 hard; plank 40 s easy. Reps not logged (target reps assumed). Session RPE 6; minutes not logged (≈ 330 at planned 55).
-
-- **Week 2, Mon Dec 21 (Lower A):** trap bar deadlift (high handles) ramp 45×8, 135×5, 185×3, top set 185×8 at RIR 3 → e1RM ≈ 234 lb (Epley); first trap bar number. Circuit 3 rounds: KB swing 40 then 45 (heaviest bell) easy; sled backward drag 205 → 315 by round 3, right; suspension hamstring curl not done (area in use; ran short treadmill bouts instead); calf raise 40 right; Pallof 40 right. Session RPE 6; minutes not logged (≈ 330 at planned 55). Hamstring hard sets this week are lower because the curl was missed.
-
-- **Week 2, Tue Dec 22 (planned easy ride):** busy in town and dark by the time he was free, so he ran on the treadmill instead: 40 min, 2.45 mi, avg HR 137 (easy band), RPE 5, session load 200. Spike ratio 1.60 by time (1.35 by distance) vs the Dec 19 run, above the 1.10 limit: flagged. New longest run in 30 days: 40 min / 2.45 mi. Short daylight on weekdays can push rides to the treadmill.
-
-- **Week 2, Wed Dec 23 (Upper B):** overhead press 3 × 8 at RIR 1 (weights not logged; planned 90 lb assumed) → e1RM ≈ 114 lb (Epley); top of range once, but RIR 1 is below the 2–3 target. Circuit 3 rounds: chest-supported row 35 right; DB bench 50 right; inverted row right; cable lateral raise 25 → 30 (Titan steps of 10) right; triceps pushdown 70 easy (20 reps in the last round; 40 s felt long for this station); dead hang 30 s right; dead bug 10 lb right. Session RPE 5, minutes not entered → planned 60, load 300.
-
-- **Week 2, Thu Dec 24 (Lower B + carries):** RDL 3 × 8 at RIR 3 (weights not logged; planned 155 assumed) → e1RM ≈ 196 lb (Epley); top of range once. Circuit 3 rounds: single-leg RDL 45 easy; sled push 240 → 260 easy, 60 s per bout; farmer's 50/hand × 40 s right; side plank 30 s right; woodchop 70 → 60 (form) right. Session RPE 5, minutes not entered → planned 55, load 275. Hamstrings only ≈ 4 hard sets this week.
+- **Week 1 (Dec 13–19, find your weights), summary:** 6 sessions; e1RM bench 158, OHP 108, RDL 184; pull-ups 8, dead hang 85 s (low bar). Week load ≈ 1,430, monotony ≈ 1.7. Chest, quads, hamstrings, triceps and side delts were under 10 hard sets. Ride Dec 18 (HR 150) and run Dec 19 (HR 144) were a little above easy.
+- **Week 2 (Dec 20–26, build):** all 6 planned sessions done (Tue ride became a 40 min treadmill run; Fri Christmas rest). Reps mostly not logged in circuits (targets assumed); lifting minutes not entered (plan totals used).
+  - e1RM (Epley): bench 158 (125×8×3, RIR 2), trap bar 234 (185×8, RIR 3; first number), OHP 114 (90×8×3, RIR 1: below target RIR), RDL 196 (155×8×3, RIR 3). Each main lift hit the top of 6–8 once (2-for-2 not met yet).
+  - Load: 330 / 330 / 200 / 300 / 275 / 0 / 225 → week ≈ 1,660, monotony ≈ 2.21, strain ≈ 3,670 (up from 1,430 / 1.7 / 2,450).
+  - Hard sets: upper back 18, abs 13.5, triceps 12, lats 12, front delts 10.5, obliques 10.5, glutes 10, biceps 9, grip 8, rear and side delts 7.5, chest 6, quads 5.5, calves 4.5, hamstrings 4. Still low: hamstrings, quads, chest, calves.
+  - Endurance: Dec 22 run 40 min / 2.45 mi, HR 137 (spike 1.60, flagged); Dec 26 run 25 min / 1.84 mi, HR 120, RPE 5, then first vest walk 15 min / 0.7 mi with 20 lb (12.5% of body weight), outdoors, HR 91; Jim said he could easily carry more. Two comfortable easy runs (Dec 22, Dec 26) → run time can grow. 30-day longest: run 40 min / 2.45 mi; vest walk 15 min / 0.7 mi at 20 lb; carry 40 s.
+  - Easy circuit stations still at Jim's ceiling: KB swing 45, single-leg RDL 45, sled push 260 (progress by reps or time).
 
 ## Schedule
 
 - 2026-12-14: driving out of town; couldn't train Tue Dec 15. Back home and training in his home gym from Wed Dec 16.
 - Dec 25: planned rest day (Christmas).
-- Holiday travel: driving to Florida Mon Dec 28, driving back Fri Jan 1 (2026-12-20). Home gym not available Dec 28–Jan 1; Jim will report what equipment he has there. Hopes to sea kayak at least once while away. Plan week 3 around the two driving days.
+- Holiday travel: driving to Florida Mon Dec 28, driving back Fri Jan 1 (2026-12-20). Home gym not available Dec 28–Jan 1; Jim will report what equipment he has there. Hopes to sea kayak at least once while away. Week 3 plan: Mon Dec 28 and Fri Jan 1 are rest days (driving); Tue–Thu bodyweight circuits and an easy run in Florida.
 
 ## Open questions
 
 - (2026-12-17) Will Jim mention the Copenhagen-plank knee discomfort to his PT? (Knee "felt fine" on Dec 19; PT question still open.)
 - (2026-12-19) Session minutes: resolved 2026-12-23 (use the plan's total time when not entered). Body weight, vest and travel answered Dec 20.
-- (2026-12-20) What workout options are available in Florida (Jim will report on arrival)? Weekly body weight from now on.
+- (2026-12-20) What workout options are available in Florida (Jim will report on arrival)? Week 3 travel days are bodyweight-only until he does.
+- (2026-12-26) Weekly body weight (none logged since Dec 20). Has the PT confirmed the knee restriction ends Jan 1, or extended it?
 
 ## Restriction history
 

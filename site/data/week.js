@@ -18,18 +18,18 @@
 */
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.week = {
-  "id": "2026-12-20",
-  "start": "2026-12-20",
-  "end": "2026-12-26",
+  "id": "2026-12-27",
+  "start": "2026-12-27",
+  "end": "2027-01-02",
   "block": 1,
-  "week_in_block": 2,
-  "title": "Week 2 · Build",
-  "purpose": "Turn week 1's numbers into working weights: three work sets on each main lift and heavier circuit loads, moving hard sets toward 10 per muscle group. Still no deep knee bends; easy cardio stays easy (heart rate 140 or lower).",
+  "week_in_block": 3,
+  "title": "Week 3 · Build (travel week)",
+  "purpose": "Keep building around the Florida trip: full-body lifting at home on Sunday and Saturday, short bodyweight circuits and an easy run while away, rest on both driving days. Still no deep knee bends; easy cardio stays at heart rate 140 or lower.",
   "days": [
     {
-      "date": "2026-12-20",
-      "title": "Upper A",
-      "focus": "Bench work sets and upper-body circuit",
+      "date": "2026-12-27",
+      "title": "Full body A",
+      "focus": "Bench work sets; full-body circuit",
       "est_minutes": 55,
       "blocks": [
         {
@@ -101,8 +101,13 @@ window.WO_DATA.week = {
           "work_sec": 40,
           "transition_sec": 30,
           "round_rest_sec": 90,
-          "note": "Set up every station first. Face pull on the Weider; no cable swaps.",
+          "note": "Set up every station first. Face pull on the Weider, Pallof on the Titan.",
           "stations": [
+            {
+              "exercise": "sled_backward_drag",
+              "time_sec": 30,
+              "weight": 315
+            },
             {
               "exercise": "one_arm_db_row",
               "reps": "10–12",
@@ -110,15 +115,16 @@ window.WO_DATA.week = {
               "weight": 40
             },
             {
-              "exercise": "db_shoulder_press",
-              "reps": "10–13",
-              "weight": 25,
-              "note": "Beat last week's 12 reps"
+              "exercise": "single_leg_rdl",
+              "reps": "10–12",
+              "per_side": true,
+              "weight": 45,
+              "note": "Slow 3 s lowering"
             },
             {
-              "exercise": "band_assisted_pull_up",
-              "reps": "8–10",
-              "note": "Purple band, foot in the loop"
+              "exercise": "db_shoulder_press",
+              "reps": "10–13",
+              "weight": 25
             },
             {
               "exercise": "face_pull",
@@ -127,22 +133,195 @@ window.WO_DATA.week = {
               "note": "Weider, high pulley"
             },
             {
-              "exercise": "ez_bar_curl",
+              "exercise": "pallof_press",
               "reps": "10–12",
-              "weight": 50
-            },
-            {
-              "exercise": "plank",
-              "time_sec": 40
+              "per_side": true,
+              "weight": 40,
+              "note": "Titan cable"
             }
           ]
         }
       ]
     },
     {
-      "date": "2026-12-21",
-      "title": "Lower A (knee-safe)",
-      "focus": "Find trap bar deadlift; hinge and sled circuit",
+      "date": "2026-12-28",
+      "title": "Rest (driving)",
+      "focus": "Travel day",
+      "est_minutes": 0,
+      "blocks": [
+        {
+          "type": "rest",
+          "note": "Driving to Florida. Full rest day."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Travel circuit A",
+      "focus": "Bodyweight push, glutes, core",
+      "est_minutes": 30,
+      "blocks": [
+        {
+          "type": "warmup",
+          "title": "Warm-up (~4 min)",
+          "items": [
+            {
+              "exercise": "cat_cow",
+              "dose": "6 slow reps"
+            },
+            {
+              "exercise": "inchworm",
+              "dose": "5"
+            },
+            {
+              "exercise": "bird_dog",
+              "dose": "6 per side"
+            }
+          ]
+        },
+        {
+          "type": "circuit",
+          "title": "Bodyweight circuit",
+          "rounds": 4,
+          "work_sec": 40,
+          "transition_sec": 15,
+          "round_rest_sec": 60,
+          "note": "No equipment needed. Stop each set with 1–2 reps left.",
+          "stations": [
+            {
+              "exercise": "push_up",
+              "reps": "12–20"
+            },
+            {
+              "exercise": "single_leg_glute_bridge",
+              "reps": "12–15",
+              "per_side": true
+            },
+            {
+              "exercise": "pike_push_up",
+              "reps": "8–12",
+              "note": "Feet on the floor, hips high"
+            },
+            {
+              "exercise": "superman_hold",
+              "time_sec": 30
+            },
+            {
+              "exercise": "side_plank",
+              "time_sec": 30,
+              "sides": 2,
+              "side_labels": [
+                "Left",
+                "Right"
+              ],
+              "switch_sec": 5
+            },
+            {
+              "exercise": "dead_bug",
+              "reps": "10",
+              "per_side": true,
+              "note": "Slow; low back flat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Easy run",
+      "focus": "Easy aerobic base",
+      "est_minutes": 35,
+      "blocks": [
+        {
+          "type": "cardio",
+          "title": "Run",
+          "exercise": "trail_run_easy",
+          "duration_min": 30,
+          "intensity": "Easy: heart rate 140 or lower (RPE 3–4)",
+          "note": "Any flat path. Kayaking instead? Log it as an activity."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Travel circuit B",
+      "focus": "Bodyweight push, glutes, core",
+      "est_minutes": 30,
+      "blocks": [
+        {
+          "type": "warmup",
+          "title": "Warm-up (~4 min)",
+          "items": [
+            {
+              "exercise": "cat_cow",
+              "dose": "6 slow reps"
+            },
+            {
+              "exercise": "inchworm",
+              "dose": "5"
+            },
+            {
+              "exercise": "bird_dog",
+              "dose": "6 per side"
+            }
+          ]
+        },
+        {
+          "type": "circuit",
+          "title": "Bodyweight circuit",
+          "rounds": 4,
+          "work_sec": 40,
+          "transition_sec": 15,
+          "round_rest_sec": 60,
+          "note": "No equipment needed. Stop each set with 1–2 reps left.",
+          "stations": [
+            {
+              "exercise": "decline_push_up",
+              "reps": "10–15",
+              "note": "Feet on a chair or bed"
+            },
+            {
+              "exercise": "single_leg_glute_bridge",
+              "reps": "12–15",
+              "per_side": true
+            },
+            {
+              "exercise": "close_grip_push_up",
+              "reps": "8–12"
+            },
+            {
+              "exercise": "bear_crawl",
+              "time_sec": 30,
+              "note": "Knees just off the floor"
+            },
+            {
+              "exercise": "hollow_body_hold",
+              "time_sec": 30
+            },
+            {
+              "exercise": "reverse_crunch",
+              "reps": "12–15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Rest (driving)",
+      "focus": "Travel day",
+      "est_minutes": 0,
+      "blocks": [
+        {
+          "type": "rest",
+          "note": "Driving home. Happy New Year! Full rest day."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Full body B",
+      "focus": "Trap bar work sets; carries",
       "est_minutes": 55,
       "blocks": [
         {
@@ -165,153 +344,39 @@ window.WO_DATA.week = {
           "title": "Main lift",
           "exercise": "trap_bar_deadlift",
           "rest_sec": 180,
-          "note": "High handles. Keep the knee bend under 90°. Work up to one top set.",
+          "note": "High handles. Keep the knee bend under 90°.",
           "sets": [
             {
               "label": "Warm-up",
               "reps": "8",
-              "weight": null
-            },
-            {
-              "label": "Ramp",
-              "reps": "5",
-              "weight": null
-            },
-            {
-              "label": "Ramp",
-              "reps": "3",
-              "weight": null
-            },
-            {
-              "label": "Top set",
-              "reps": "5–8",
-              "weight": null,
-              "rir": "2–3",
-              "key": true
-            }
-          ]
-        },
-        {
-          "type": "circuit",
-          "title": "Circuit",
-          "rounds": 3,
-          "work_sec": 40,
-          "transition_sec": 30,
-          "round_rest_sec": 90,
-          "stations": [
-            {
-              "exercise": "kb_swing",
-              "reps": "12–15",
-              "weight": 44,
-              "note": "Next bell up from 35"
-            },
-            {
-              "exercise": "sled_backward_drag",
-              "time_sec": 30,
-              "weight": 205
-            },
-            {
-              "exercise": "suspension_hamstring_curl",
-              "reps": "12–15",
-              "note": "Hips high the whole set"
-            },
-            {
-              "exercise": "single_leg_calf_raise",
-              "reps": "12–15",
-              "per_side": true,
-              "weight": 40
-            },
-            {
-              "exercise": "pallof_press",
-              "reps": "10–12",
-              "per_side": true,
-              "weight": 40,
-              "note": "Titan cable"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Easy ride",
-      "focus": "Easy aerobic volume",
-      "est_minutes": 50,
-      "blocks": [
-        {
-          "type": "cardio",
-          "title": "Ride",
-          "exercise": "mtb_endurance_ride",
-          "duration_min": 40,
-          "intensity": "Easy: heart rate 140 or lower; walk steep climbs",
-          "note": "Sunny, 55°F; rain arrives tonight, so ride by mid-afternoon.",
-          "alternative": {
-            "exercise": "treadmill_easy_run",
-            "duration_min": 25,
-            "when": "Rain or wet trails"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Upper B",
-      "focus": "Overhead press work sets; grip",
-      "est_minutes": 60,
-      "blocks": [
-        {
-          "type": "warmup",
-          "title": "Warm-up (~4 min)",
-          "items": [
-            {
-              "exercise": "band_pull_apart",
-              "dose": "15"
-            },
-            {
-              "exercise": "scap_pull_up",
-              "dose": "8"
-            }
-          ],
-          "note": "Then the lighter ramp-up sets of the main lift finish the warm-up."
-        },
-        {
-          "type": "strength",
-          "title": "Main lift",
-          "exercise": "overhead_press",
-          "rest_sec": 180,
-          "note": "Squeeze glutes; no leg drive.",
-          "sets": [
-            {
-              "label": "Warm-up",
-              "reps": "10",
               "weight": 45
             },
             {
               "label": "Ramp",
               "reps": "5",
-              "weight": 65
+              "weight": 135
             },
             {
               "label": "Ramp",
               "reps": "3",
-              "weight": 80
+              "weight": 165
             },
             {
               "label": "Work 1",
               "reps": "6–8",
-              "weight": 90,
+              "weight": 185,
               "rir": "2–3"
             },
             {
               "label": "Work 2",
               "reps": "6–8",
-              "weight": 90,
+              "weight": 185,
               "rir": "2–3"
             },
             {
               "label": "Work 3",
               "reps": "6–8",
-              "weight": 90,
+              "weight": 185,
               "rir": "2–3",
               "key": true
             }
@@ -324,13 +389,13 @@ window.WO_DATA.week = {
           "work_sec": 40,
           "transition_sec": 30,
           "round_rest_sec": 90,
-          "note": "Lateral raise on the Titan, pushdown on the Weider.",
+          "note": "Set up every station first. Lateral raise on the Titan.",
           "stations": [
             {
-              "exercise": "chest_supported_db_row",
-              "reps": "10–13",
-              "weight": 35,
-              "note": "Beat last week's 12 reps"
+              "exercise": "sled_push",
+              "time_sec": 60,
+              "weight": 260,
+              "note": "Short steps; no deep knee bend"
             },
             {
               "exercise": "db_bench_press",
@@ -338,27 +403,22 @@ window.WO_DATA.week = {
               "weight": 50
             },
             {
-              "exercise": "barbell_inverted_row",
-              "reps": "10–12",
-              "note": "Bar low in the rack"
+              "exercise": "chest_supported_db_row",
+              "reps": "10–13",
+              "weight": 35
+            },
+            {
+              "exercise": "farmers_carry",
+              "time_sec": 44,
+              "weight": 50,
+              "note": "Weight is per hand"
             },
             {
               "exercise": "cable_lateral_raise",
               "reps": "12–15",
               "per_side": true,
-              "weight": 25,
+              "weight": 30,
               "note": "Titan, low pulley"
-            },
-            {
-              "exercise": "triceps_pushdown",
-              "reps": "12–15",
-              "weight": 70,
-              "note": "Weider, high pulley"
-            },
-            {
-              "exercise": "dead_hang",
-              "time_sec": 30,
-              "note": "Highest bar, feet off the floor"
             },
             {
               "exercise": "dead_bug",
@@ -368,154 +428,6 @@ window.WO_DATA.week = {
               "note": "10 lb dumbbell per hand"
             }
           ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Lower B + carries",
-      "focus": "RDL work sets, sled and carries",
-      "est_minutes": 55,
-      "blocks": [
-        {
-          "type": "warmup",
-          "title": "Warm-up (~4 min)",
-          "items": [
-            {
-              "exercise": "glute_bridge",
-              "dose": "10"
-            },
-            {
-              "exercise": "lateral_band_walk",
-              "dose": "10 steps each way"
-            }
-          ],
-          "note": "Then the lighter ramp-up sets of the main lift finish the warm-up."
-        },
-        {
-          "type": "strength",
-          "title": "Main lift",
-          "exercise": "romanian_deadlift",
-          "rest_sec": 150,
-          "note": "Barbell. Hinge only as far as your back stays flat.",
-          "sets": [
-            {
-              "label": "Warm-up",
-              "reps": "10",
-              "weight": 65
-            },
-            {
-              "label": "Ramp",
-              "reps": "6",
-              "weight": 95
-            },
-            {
-              "label": "Ramp",
-              "reps": "4",
-              "weight": 135
-            },
-            {
-              "label": "Work 1",
-              "reps": "6–8",
-              "weight": 155,
-              "rir": "2–3"
-            },
-            {
-              "label": "Work 2",
-              "reps": "6–8",
-              "weight": 155,
-              "rir": "2–3"
-            },
-            {
-              "label": "Work 3",
-              "reps": "6–8",
-              "weight": 155,
-              "rir": "2–3",
-              "key": true
-            }
-          ]
-        },
-        {
-          "type": "circuit",
-          "title": "Circuit",
-          "rounds": 3,
-          "work_sec": 40,
-          "transition_sec": 40,
-          "round_rest_sec": 120,
-          "note": "Carries are heavy: use the full 40 s between stations.",
-          "stations": [
-            {
-              "exercise": "single_leg_rdl",
-              "reps": "8–10",
-              "per_side": true,
-              "weight": 45
-            },
-            {
-              "exercise": "sled_push",
-              "time_sec": 30,
-              "weight": 240,
-              "note": "Short steps; no deep knee bend"
-            },
-            {
-              "exercise": "farmers_carry",
-              "time_sec": 40,
-              "weight": 50,
-              "note": "Weight is per hand"
-            },
-            {
-              "exercise": "side_plank",
-              "time_sec": 30,
-              "sides": 2,
-              "side_labels": [
-                "Left",
-                "Right"
-              ],
-              "switch_sec": 5
-            },
-            {
-              "exercise": "cable_woodchop",
-              "reps": "10",
-              "per_side": true,
-              "weight": 70,
-              "note": "Titan cable"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Rest (Christmas)",
-      "focus": "Full rest",
-      "est_minutes": 0,
-      "blocks": [
-        {
-          "type": "rest",
-          "note": "Merry Christmas. Full rest day."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Easy run + vest walk",
-      "focus": "Easy aerobic base; first loaded walk",
-      "est_minutes": 45,
-      "blocks": [
-        {
-          "type": "cardio",
-          "title": "Run",
-          "exercise": "treadmill_easy_run",
-          "duration_min": 25,
-          "intensity": "Easy: heart rate 140 or lower (RPE 3–4)",
-          "note": "Brisk walk the first 3–5 min. Slow down if HR passes 140."
-        },
-        {
-          "type": "cardio",
-          "title": "Vest walk",
-          "exercise": "treadmill_vest_walk",
-          "duration_min": 15,
-          "intensity": "Easy: brisk walk, nose-breathing pace",
-          "note": "Vest 20 lb or lighter. Log the vest weight in Notes."
         }
       ]
     }
