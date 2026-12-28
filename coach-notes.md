@@ -55,6 +55,7 @@ When a restriction ends, move it to the history section below with a one-line ou
   - Hard sets: upper back 18, abs 13.5, triceps 12, lats 12, front delts 10.5, obliques 10.5, glutes 10, biceps 9, grip 8, rear and side delts 7.5, chest 6, quads 5.5, calves 4.5, hamstrings 4. Still low: hamstrings, quads, chest, calves.
   - Endurance: Dec 22 run 40 min / 2.45 mi, HR 137 (spike 1.60, flagged); Dec 26 run 25 min / 1.84 mi, HR 120, RPE 5, then first vest walk 15 min / 0.7 mi with 20 lb (12.5% of body weight), outdoors, HR 91; Jim said he could easily carry more. Two comfortable easy runs (Dec 22, Dec 26) → run time can grow. 30-day longest: run 40 min / 2.45 mi; vest walk 15 min / 0.7 mi at 20 lb; carry 40 s.
   - Easy circuit stations still at Jim's ceiling: KB swing 45, single-leg RDL 45, sled push 260 (progress by reps or time).
+- **Week 3 (Dec 27 – Jan 2, travel):** Sun Dec 27 bench 125 × 10, 8, 11 at RIR 2 → 2-for-2 met (next bench 130); e1RM ≈ 171. One-arm row 40 and sled drag 315 rated easy. Log left unsaved (no RPE or minutes).
 
 ## Schedule
 

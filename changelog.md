@@ -2,6 +2,16 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2026-12-27 · nightly
+
+Reviewed: Sun Dec 27 (Full body A), the only day since the Dec 26 weekly. Log row present but still "started", not saved: no session RPE, minutes or note, so today's session load can't be calculated yet (plan time 55 min). Bench press (weights not logged; planned 125 lb assumed): ramp 10/5/3, then 10, 8, 11 reps, RIR 2 on the key set. Above the top of 6–8 for the second session in a row (Dec 20: 8, 8, 8), so the 2-for-2 rule is met: next bench session goes to 130 lb (+5 lb, upper-body increment), back to 6 reps. e1RM (Epley) ≈ 171 (125×11; above 10 reps is less reliable) vs 158 last week; block target 167 reached. Circuit 3 rounds (reps not logged, targets assumed): sled backward drag 315 easy (was right); one-arm DB row 40 easy; single-leg RDL 45 right at 10–12 reps; DB shoulder press 25 right; face pull 80 right; Pallof press 40 (Titan) right. Hard sets today: bench 3 (chest, triceps 3; front delts 1.5); single-leg RDL 3 (hamstrings, glutes 3; adductors, abs, grip 1.5); DB shoulder press 3 (front delts, triceps 3; side delts, upper back 1.5); face pull 3 (rear delts, upper back 3; side delts 1.5); Pallof 3 (obliques, abs 3; glutes 1.5). Sled drag and row were easy, so not counted. No pain or new notes. None of today's exercises recur this week (Sat uses DB bench, chest-supported row and sled push, all unaffected). Spike: no run, hike or carry today; Wed 30 min run vs 40 min 30-day longest = 0.75. Restrictions: none expired (knee and knee-copenhagen end Jan 1); applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: Tue–Thu are in Florida and Saturday is indoors, so there are no outdoor Brevard sessions left this week and no forecast check was needed.
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Mon Dec 28 – Sat Jan 2 | Exercises and weights | No changes | Today's exercises don't recur this week |
+| Weekly planner | Bench press | Flag: 2-for-2 met; next bench 130 lb × 6–8 | Dec 20 (8, 8, 8) and Dec 27 (10, 8, 11), RIR 2 |
+| Weekly planner | One-arm DB row, sled backward drag | Flag: rated easy (40 lb; 315 lb); row → 45 lb next time, drag by time | Dec 27 feel ratings; easy = weight can go up |
+
 ## 2026-12-26 · weekly
 
 **Week 2 review (Dec 20–26, build).** Logs read for all 7 days: 6 sessions done, Fri Dec 25 rest (Christmas, no row as planned). Sat Dec 26: treadmill-plan run done as 25 min / 1.84 mi, avg HR 120, then vest walk outdoors 15 min / 0.7 mi with 20 lb, HR 91; RPE 5; minutes not entered → plan's 45 min → load 225. Jim: "felt good", could have carried more in the vest. No pain or PT notes this week.

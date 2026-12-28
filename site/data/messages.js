@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-27-bench-2for2",
+    "date": "2026-12-27",
+    "text": "Great bench: 125 for 10, 8 and 11 with 2 left. That's two sessions at the top of the range, so the bench goes up to 130 next time. Today's log isn't saved yet: please tap save and add your session effort and minutes. Safe drive tomorrow! Still open: your body weight, and the PT's word on the knee."
+  },
+  {
     "id": "2026-12-26-week3",
     "date": "2026-12-26",
     "text": "Strong week 2: all sessions done; est. maxes bench 158, trap bar 234, OHP 114, RDL 196. Week 3 fits the trip: lift Sun and Sat at home, bodyweight circuits and a 30 min easy run in Florida, rest on driving days. Safe travels! Questions: your body weight, and has your PT confirmed the knee limit ends Jan 1?"
