@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-28-knee-jan20",
+    "date": "2026-12-28",
+    "text": "Thanks for saving Sunday and for the update. Noted: 165 lb, and the knee limits (no deep knee bends, no Copenhagen planks) now run through Jan 20. The rest of this week already fits, so nothing changes. Question: is Jan 20 your PT's date, and did they say what's next after it? Answer in your next Notes."
+  },
+  {
     "id": "2026-12-27-bench-2for2",
     "date": "2026-12-27",
     "text": "Great bench: 125 for 10, 8 and 11 with 2 left. That's two sessions at the top of the range, so the bench goes up to 130 next time. Today's log isn't saved yet: please tap save and add your session effort and minutes. Safe drive tomorrow! Still open: your body weight, and the PT's word on the knee."

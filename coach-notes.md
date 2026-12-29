@@ -6,8 +6,8 @@ The planner's running memory. Read this before every review, and update it after
 
 | Restriction | Source | Start | End (inclusive) | How to apply |
 | --- | --- | --- | --- | --- |
-| No deep knee bends | Physical therapist | 2026-12-12 | 2027-01-01 | Exclude exercises with `deep_knee_flexion` = yes. Exercises marked partial are allowed with knee bend kept shallower than about 90°. PT has cleared mountain biking (Jim, 2026-12-16). |
-| No Copenhagen planks | Jim (session note) | 2026-12-18 | 2027-01-01 (review with knee restriction) | Right knee uncomfortable with the pressure angle of the knee-on-bench Copenhagen plank (2026-12-17). Exclude `copenhagen_plank`; cover adductors/lateral core with side planks, suitcase carries or lateral lunges (partial, shallow). |
+| No deep knee bends | Physical therapist | 2026-12-12 | 2027-01-20 (extended; Jim, 2026-12-27: "keep following the PT guidelines until January 20th") | Exclude exercises with `deep_knee_flexion` = yes. Exercises marked partial are allowed with knee bend kept shallower than about 90°. PT has cleared mountain biking (Jim, 2026-12-16). |
+| No Copenhagen planks | Jim (session note) | 2026-12-18 | 2027-01-20 (extended with the knee restriction) | Right knee uncomfortable with the pressure angle of the knee-on-bench Copenhagen plank (2026-12-17). Exclude `copenhagen_plank`; cover adductors/lateral core with side planks, suitcase carries or lateral lunges (partial, shallow). |
 
 When a restriction ends, move it to the history section below with a one-line outcome. Do not reintroduce restricted exercises at full load right away: return to them at reduced load or depth for the first week.
 
@@ -42,12 +42,12 @@ When a restriction ends, move it to the history section below with a one-line ou
 
 ## Injury and health history
 
-- December 2026: knee, under physical therapist care (see Active restrictions).
+- December 2026: knee, under physical therapist care (see Active restrictions). 2026-12-27: Jim will keep following the PT guidelines until Jan 20, 2027, so knee-flexion work stays limited (no deep bends; partial under ~90°) through then.
 - 2026-12-17: right knee "a bit uncomfortable" during Copenhagen planks (knee on bench); swapped to a plank with side-to-side knee drops. No other pain reported.
 
 ## Trends and observations
 
-- **Profile (2026-12-19):** male, 46 (47 on Dec 21); resting HR 59. HR max ≈ 175 (Tanaka, age 47). Easy 117–140 bpm, hard 158+ (Karvonen). Body weight 160 lb (72.6 kg, 2026-12-20): 25% for carries/vest ≈ 40 lb; protein ≈ 116 g/day (1.6 g/kg).
+- **Profile (2026-12-19):** male, 46 (47 on Dec 21); resting HR 59. HR max ≈ 175 (Tanaka, age 47). Easy 117–140 bpm, hard 158+ (Karvonen). Body weight 165 lb (74.8 kg, 2026-12-27; was 160 on Dec 20): 25% for carries/vest ≈ 41 lb; protein ≈ 120 g/day (1.6 g/kg).
 - **Week 1 (Dec 13–19, find your weights), summary:** 6 sessions; e1RM bench 158, OHP 108, RDL 184; pull-ups 8, dead hang 85 s (low bar). Week load ≈ 1,430, monotony ≈ 1.7. Chest, quads, hamstrings, triceps and side delts were under 10 hard sets. Ride Dec 18 (HR 150) and run Dec 19 (HR 144) were a little above easy.
 - **Week 2 (Dec 20–26, build):** all 6 planned sessions done (Tue ride became a 40 min treadmill run; Fri Christmas rest). Reps mostly not logged in circuits (targets assumed); lifting minutes not entered (plan totals used).
   - e1RM (Epley): bench 158 (125×8×3, RIR 2), trap bar 234 (185×8, RIR 3; first number), OHP 114 (90×8×3, RIR 1: below target RIR), RDL 196 (155×8×3, RIR 3). Each main lift hit the top of 6–8 once (2-for-2 not met yet).
@@ -55,7 +55,7 @@ When a restriction ends, move it to the history section below with a one-line ou
   - Hard sets: upper back 18, abs 13.5, triceps 12, lats 12, front delts 10.5, obliques 10.5, glutes 10, biceps 9, grip 8, rear and side delts 7.5, chest 6, quads 5.5, calves 4.5, hamstrings 4. Still low: hamstrings, quads, chest, calves.
   - Endurance: Dec 22 run 40 min / 2.45 mi, HR 137 (spike 1.60, flagged); Dec 26 run 25 min / 1.84 mi, HR 120, RPE 5, then first vest walk 15 min / 0.7 mi with 20 lb (12.5% of body weight), outdoors, HR 91; Jim said he could easily carry more. Two comfortable easy runs (Dec 22, Dec 26) → run time can grow. 30-day longest: run 40 min / 2.45 mi; vest walk 15 min / 0.7 mi at 20 lb; carry 40 s.
   - Easy circuit stations still at Jim's ceiling: KB swing 45, single-leg RDL 45, sled push 260 (progress by reps or time).
-- **Week 3 (Dec 27 – Jan 2, travel):** Sun Dec 27 bench 125 × 10, 8, 11 at RIR 2 → 2-for-2 met (next bench 130); e1RM ≈ 171. One-arm row 40 and sled drag 315 rated easy. Log left unsaved (no RPE or minutes).
+- **Week 3 (Dec 27 – Jan 2, travel):** Sun Dec 27 bench 125 × 10, 8, 11 at RIR 2 → 2-for-2 met (next bench 130); e1RM ≈ 171. One-arm row 40 and sled drag 315 rated easy. Saved Dec 28: RPE 5, minutes not entered → 55 → load 275. Mon Dec 28 rest (driving), no row, as planned.
 
 ## Schedule
 
@@ -68,7 +68,8 @@ When a restriction ends, move it to the history section below with a one-line ou
 - (2026-12-17) Will Jim mention the Copenhagen-plank knee discomfort to his PT? (Knee "felt fine" on Dec 19; PT question still open.)
 - (2026-12-19) Session minutes: resolved 2026-12-23 (use the plan's total time when not entered). Body weight, vest and travel answered Dec 20.
 - (2026-12-20) What workout options are available in Florida (Jim will report on arrival)? Week 3 travel days are bodyweight-only until he does.
-- (2026-12-26) Weekly body weight (none logged since Dec 20). Has the PT confirmed the knee restriction ends Jan 1, or extended it?
+- (2026-12-26) Body weight: answered Dec 27 (165 lb). Knee restriction: extended to Jan 20 (Dec 27 note); still unknown whether that date is the PT's or Jim's own.
+- (2026-12-28) Is Jan 20 the PT's date, and what does the PT want after it?
 
 ## Restriction history
 
