@@ -2,6 +2,14 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2026-12-29 · nightly
+
+Reviewed: Tue Dec 29 (Travel circuit A, Florida), the only day since the Dec 28 nightly. No log row yet at 11:46 PM ET; since it's today, it isn't treated as missed. Jim may still log it, and the plan assumes today's session may still happen. Last row in the sheet is still Dec 27 (saved, RPE 5, no new notes). No new information about pain, PT, schedule or equipment. Week so far: 275 (Sun) + 0 (Mon rest) = 275; today's load is unknown until it's logged. Hard sets are unchanged from the Dec 27 entry. Spike: Wed 30 min run vs 40 min 30-day longest = 0.75. Restrictions: none expired (knee and knee-copenhagen run to Jan 20); applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: Wed and Thu are in Florida and Saturday is indoors, so no outdoor Brevard sessions remain this week; no forecast check needed.
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Wed Dec 30 – Sat Jan 2 | Exercises and weights | No changes | No new log data; plan already fits the knee restriction |
+
 ## 2026-12-28 · nightly
 
 Reviewed: Sun Dec 27 (now saved) and Mon Dec 28. Dec 27 log is unchanged apart from the save: session RPE 5, minutes not entered → plan's 55 min → session load 275. Lifting numbers as in last night's entry (bench 125 × 10, 8, 11, RIR 2; e1RM ≈ 171; 2-for-2 met). Week so far: 275 + 0 = 275. Mon Dec 28 was a planned rest day (driving to Florida); no row, which is expected, so nothing was missed. New notes (Dec 27): body weight 165 lb (was 160) → 25% carry/vest ceiling ≈ 41 lb, last vest walk 20 lb = 12.1%; "keep following the PT guidelines until January 20th" → knee and Copenhagen-plank restrictions extended from Jan 1 to Jan 20. Rest of week checked against the extended restriction: no `deep_knee_flexion` = yes exercises; bear crawl (Thu) and trap bar deadlift (Sat) are partial and already under the 90° caution. Spike: Wed 30 min run vs 40 min 30-day longest = 0.75. Restrictions applied: knee, knee-copenhagen (both now to Jan 20), Training alone, jim-dislikes. Weather: Tue–Thu in Florida and Saturday indoors, so no outdoor Brevard sessions remain this week; no forecast check needed.
