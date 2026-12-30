@@ -290,9 +290,15 @@ window.WO_DATA.week = {
               "reps": "8–12"
             },
             {
-              "exercise": "bear_crawl",
+              "exercise": "side_plank",
               "time_sec": 30,
-              "note": "Knees just off the floor"
+              "sides": 2,
+              "side_labels": [
+                "Left",
+                "Right"
+              ],
+              "switch_sec": 5,
+              "note": "Hips high, body straight"
             },
             {
               "exercise": "hollow_body_hold",

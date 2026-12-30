@@ -18,8 +18,8 @@ window.WO_DATA.restrictions = [
     "title": "No deep knee bends",
     "source": "Physical therapist",
     "start": "2026-12-12",
-    "end": "2027-01-20",
-    "summary": "Avoid deep knee bends. Extended to Jan 20 (Jim, Dec 27 note).",
+    "end": "2027-02-28",
+    "summary": "Avoid deep knee bends. Open-ended: stays until Jim says otherwise (Dec 29 note). Feb 28 is only a review date; ask Jim before it lapses.",
     "rules": [
       {
         "action": "exclude",
@@ -45,8 +45,8 @@ window.WO_DATA.restrictions = [
     "title": "No Copenhagen planks",
     "source": "Jim (session note)",
     "start": "2026-12-18",
-    "end": "2027-01-20",
-    "summary": "Right knee was uncomfortable under the bench pressure. Use side planks instead; review with the knee restriction (extended to Jan 20).",
+    "end": "2027-02-28",
+    "summary": "Right knee was uncomfortable under the bench pressure. Use side planks instead; follows the knee restriction (open-ended, review Feb 28).",
     "rules": [
       {
         "action": "exclude",

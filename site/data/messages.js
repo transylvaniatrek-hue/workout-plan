@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-30-beach-knee",
+    "date": "2026-12-30",
+    "text": "Boogie boarding beats a circuit on vacation! Tuesday's workout won't be made up. Thursday swaps the bear crawl for side planks, easier on the knee. Knee limits now stay on until you say otherwise. Questions: how hard was the beach hour (0–10)? Is the knee bothering you, or is this just caution? Answer in your next Notes."
+  },
+  {
     "id": "2026-12-28-knee-jan20",
     "date": "2026-12-28",
     "text": "Thanks for saving Sunday and for the update. Noted: 165 lb, and the knee limits (no deep knee bends, no Copenhagen planks) now run through Jan 20. The rest of this week already fits, so nothing changes. Question: is Jan 20 your PT's date, and did they say what's next after it? Answer in your next Notes."

@@ -2,6 +2,17 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2026-12-30 · nightly
+
+Reviewed: Tue Dec 29 (now logged) and Wed Dec 30 (today; no row yet at 12:05 AM ET, so not missed: the run may still happen). Dec 29: travel circuit A not done; instead about 60 min of boogie boarding and playing in the waves (in the note, not entered as an activity). Session RPE not entered, so the load can't be calculated; if it was a moderate RPE 4, ≈ 240. Week so far: 275 (Sun) + 0 (Mon) + Dec 29 (unknown, ≈ 240) ≈ 515. No hard sets on Dec 29 (no lifting). New note: "consider my knee needing to be cared for until I tell you otherwise" → knee and Copenhagen-plank restrictions made open-ended (stored end Feb 28 is a review date only). Missed-session check: chest, glutes, shoulders and core each still get 2+ sessions this week (Sun, Thu, Sat), so nothing is crammed in; but the side plank was the week's only anti-lateral-flexion core work. Spike: Wed 30 min run vs 40 min 30-day longest = 0.75; boogie boarding isn't a run, hike or carry. Restrictions: none expired; applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: Thu is in Florida and Sat is indoors, so no outdoor Brevard sessions remain; no forecast check needed.
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Tue Dec 29 | Travel circuit A | Missed; not made up | Dec 29 note; weekly minimums still met, don't cram missed volume |
+| Thu Dec 31 | Bear crawl → side plank (30 s per side) | Swapped | Tue's side plank was the week's only anti-lateral-flexion core work; bear crawl is partial knee flexion and Jim wants the knee cared for |
+| Restrictions | No deep knee bends; No Copenhagen planks | End Jan 20 → open-ended (review date Feb 28) | Dec 29 note: knee needs care until Jim says otherwise |
+| Weekly planner | Block plan week 4 | Flag: knee-flexion reintroduction (Jan 3–9) on hold until Jim clears it | Open-ended knee restriction |
+
 ## 2026-12-29 · nightly
 
 Reviewed: Tue Dec 29 (Travel circuit A, Florida), the only day since the Dec 28 nightly. No log row yet at 11:46 PM ET; since it's today, it isn't treated as missed. Jim may still log it, and the plan assumes today's session may still happen. Last row in the sheet is still Dec 27 (saved, RPE 5, no new notes). No new information about pain, PT, schedule or equipment. Week so far: 275 (Sun) + 0 (Mon rest) = 275; today's load is unknown until it's logged. Hard sets are unchanged from the Dec 27 entry. Spike: Wed 30 min run vs 40 min 30-day longest = 0.75. Restrictions: none expired (knee and knee-copenhagen run to Jan 20); applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: Wed and Thu are in Florida and Saturday is indoors, so no outdoor Brevard sessions remain this week; no forecast check needed.
