@@ -4,6 +4,16 @@ Every plan change, newest first. The nightly adjuster and the weekly planner eac
 
 ## 2026-12-30 · nightly
 
+Reviewed: Wed Dec 30 (today, logged at 9:49 AM ET), plus Jim's answers about Dec 29. The earlier Dec 30 entry was written at 12:05 AM ET before today's log existed. Wed easy run: 31 min / 2.56 mi (12:06 per mile; Dec 26 was 13:35), avg HR 142 vs easy cap 140 (just over), RPE 5 → load 155. Dec 29 beach hour effort ≈ 4 (Jim) → load 240 (estimate confirmed). Week so far: 275 + 0 + 240 + 155 = 670. No hard sets today (run only). Spike: 31 / 40 min (30-day longest, Dec 22) = 0.78, under 1.10. Run time progressed 25 → 31 min (one variable); HR a little high, so next run holds time and pace eases. New notes: no knee pain, open-ended limit is caution; plans to kayak Thu and may still do circuit B. Kayaking is mostly upper-body pulling; circuit B is push, glutes and core, so no same-muscle conflict. Restrictions: none expired; applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: Thu is in Florida and Sat is indoors, so no outdoor Brevard sessions remain; no forecast check needed.
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Thu Dec 31 | Travel circuit B (block note) | Added: kayaking too, circuit first or hours apart | Dec 30 note (kayaking planned); structure rule: lift before endurance work or separate by several hours |
+| Thu Dec 31 – Sat Jan 2 | Exercises and weights | No changes | Knee caution only, no pain; plan already fits restrictions |
+| Weekly planner | Easy run | Flag: hold ~30 min, keep HR ≤ 140 (slower pace) | Dec 30 avg HR 142, RPE 5 above easy target 3–4 |
+
+## 2026-12-30 · nightly
+
 Reviewed: Tue Dec 29 (now logged) and Wed Dec 30 (today; no row yet at 12:05 AM ET, so not missed: the run may still happen). Dec 29: travel circuit A not done; instead about 60 min of boogie boarding and playing in the waves (in the note, not entered as an activity). Session RPE not entered, so the load can't be calculated; if it was a moderate RPE 4, ≈ 240. Week so far: 275 (Sun) + 0 (Mon) + Dec 29 (unknown, ≈ 240) ≈ 515. No hard sets on Dec 29 (no lifting). New note: "consider my knee needing to be cared for until I tell you otherwise" → knee and Copenhagen-plank restrictions made open-ended (stored end Feb 28 is a review date only). Missed-session check: chest, glutes, shoulders and core each still get 2+ sessions this week (Sun, Thu, Sat), so nothing is crammed in; but the side plank was the week's only anti-lateral-flexion core work. Spike: Wed 30 min run vs 40 min 30-day longest = 0.75; boogie boarding isn't a run, hike or carry. Restrictions: none expired; applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: Thu is in Florida and Sat is indoors, so no outdoor Brevard sessions remain; no forecast check needed.
 
 | Day | Block or exercise | Change | Reason |

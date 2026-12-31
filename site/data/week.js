@@ -273,7 +273,7 @@ window.WO_DATA.week = {
           "work_sec": 40,
           "transition_sec": 15,
           "round_rest_sec": 60,
-          "note": "No equipment needed. Stop each set with 1–2 reps left.",
+          "note": "Stop each set with 1–2 reps left. Kayaking too? Circuit first, or hours apart.",
           "stations": [
             {
               "exercise": "decline_push_up",

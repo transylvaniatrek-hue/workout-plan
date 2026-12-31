@@ -44,6 +44,7 @@ When a restriction ends, move it to the history section below with a one-line ou
 
 - December 2026: knee, under physical therapist care (see Active restrictions). 2026-12-27: Jim will keep following the PT guidelines until Jan 20, 2027, so knee-flexion work stays limited (no deep bends; partial under ~90°) through then.
 - 2026-12-29: Jim: treat the knee as needing care until he says otherwise. Restrictions are now open-ended; the week 4 knee-flexion reintroduction in the block plan is on hold. Keep partial-flexion work shallow and limited.
+- 2026-12-30: no knee pain; the open-ended limit is caution (Jim: "best to be cautious").
 - 2026-12-17: right knee "a bit uncomfortable" during Copenhagen planks (knee on bench); swapped to a plank with side-to-side knee drops. No other pain reported.
 
 ## Trends and observations
@@ -56,7 +57,7 @@ When a restriction ends, move it to the history section below with a one-line ou
   - Hard sets: upper back 18, abs 13.5, triceps 12, lats 12, front delts 10.5, obliques 10.5, glutes 10, biceps 9, grip 8, rear and side delts 7.5, chest 6, quads 5.5, calves 4.5, hamstrings 4. Still low: hamstrings, quads, chest, calves.
   - Endurance: Dec 22 run 40 min / 2.45 mi, HR 137 (spike 1.60, flagged); Dec 26 run 25 min / 1.84 mi, HR 120, RPE 5, then first vest walk 15 min / 0.7 mi with 20 lb (12.5% of body weight), outdoors, HR 91; Jim said he could easily carry more. Two comfortable easy runs (Dec 22, Dec 26) → run time can grow. 30-day longest: run 40 min / 2.45 mi; vest walk 15 min / 0.7 mi at 20 lb; carry 40 s.
   - Easy circuit stations still at Jim's ceiling: KB swing 45, single-leg RDL 45, sled push 260 (progress by reps or time).
-- **Week 3 (Dec 27 – Jan 2, travel):** Sun Dec 27 bench 125 × 10, 8, 11 at RIR 2 → 2-for-2 met (next bench 130); e1RM ≈ 171. One-arm row 40 and sled drag 315 rated easy. Saved Dec 28: RPE 5, minutes not entered → 55 → load 275. Mon Dec 28 rest (driving), no row, as planned. Tue Dec 29: travel circuit A not done; boogie boarding in the waves ~60 min instead (effort not logged).
+- **Week 3 (Dec 27 – Jan 2, travel):** Sun Dec 27 bench 125 × 10, 8, 11 at RIR 2 → 2-for-2 met (next bench 130); e1RM ≈ 171. One-arm row 40 and sled drag 315 rated easy. Saved Dec 28: RPE 5, minutes not entered → 55 → load 275. Mon Dec 28 rest (driving), no row, as planned. Tue Dec 29: travel circuit A not done; boogie boarding in the waves ~60 min instead (Jim, Dec 30: effort about 4 → load 240). Wed Dec 30: easy run 31 min / 2.56 mi (12:06/mi, faster than Dec 26's 13:35), avg HR 142 (just above the 140 easy cap), RPE 5 → load 155. Week so far ≈ 670. Jim plans to kayak Thu Dec 31 and may still do circuit B.
 
 ## Schedule
 
@@ -71,7 +72,7 @@ When a restriction ends, move it to the history section below with a one-line ou
 - (2026-12-20) What workout options are available in Florida (Jim will report on arrival)? Week 3 travel days are bodyweight-only until he does.
 - (2026-12-26) Body weight: answered Dec 27 (165 lb). Knee restriction: extended to Jan 20 (Dec 27 note); still unknown whether that date is the PT's or Jim's own.
 - (2026-12-28) Is Jan 20 the PT's date? Superseded 2026-12-29: knee care is open-ended until Jim says otherwise.
-- (2026-12-29) How hard was the Dec 29 boogie boarding (0–10)? Is the knee bothering him, or is the open-ended limit just caution?
+- (2026-12-29) How hard was the Dec 29 boogie boarding (0–10)? Is the knee bothering him, or is the open-ended limit just caution? Answered Dec 30: about 4; no knee pain, just caution.
 
 ## Restriction history
 

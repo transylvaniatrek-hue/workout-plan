@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-30-run-kayak",
+    "date": "2026-12-30",
+    "text": "Thanks for the answers. Good run: 31 min, 2.56 mi. Average HR 142 was just over the easy cap of 140, so ease the pace slightly next time. Enjoy the kayaking! If you also do the circuit, do it first or a few hours apart, and log the kayaking as an activity with minutes and effort."
+  },
+  {
     "id": "2026-12-30-beach-knee",
     "date": "2026-12-30",
     "text": "Boogie boarding beats a circuit on vacation! Tuesday's workout won't be made up. Thursday swaps the bear crawl for side planks, easier on the knee. Knee limits now stay on until you say otherwise. Questions: how hard was the beach hour (0–10)? Is the knee bothering you, or is this just caution? Answer in your next Notes."
