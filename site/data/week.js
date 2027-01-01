@@ -314,13 +314,17 @@ window.WO_DATA.week = {
     },
     {
       "date": "2027-01-01",
-      "title": "Rest (driving)",
-      "focus": "Travel day",
-      "est_minutes": 0,
+      "title": "Rest or short easy run",
+      "focus": "Travel day; run optional",
+      "est_minutes": 20,
       "blocks": [
         {
-          "type": "rest",
-          "note": "Driving home. Happy New Year! Full rest day."
+          "type": "cardio",
+          "title": "Optional run",
+          "exercise": "trail_run_easy",
+          "duration_min": 20,
+          "intensity": "Easy: heart rate 140 or lower (RPE 3)",
+          "note": "Optional, before the drive. Full rest is fine too."
         }
       ]
     },

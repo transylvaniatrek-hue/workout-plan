@@ -7,6 +7,11 @@
 window.WO_DATA = window.WO_DATA || {};
 window.WO_DATA.messages = [
   {
+    "id": "2026-12-31-run-or-rest",
+    "date": "2026-12-31",
+    "text": "Nice circuit, and a great paddle! Short run tomorrow is fine: I added an optional 20 min easy run (HR 140 or lower) before the drive. Resting is fine too; your choice. Push-ups and glute bridges felt easy, so they'll get harder next time. Safe drive home, and Happy New Year!"
+  },
+  {
     "id": "2026-12-30-run-kayak",
     "date": "2026-12-30",
     "text": "Thanks for the answers. Good run: 31 min, 2.56 mi. Average HR 142 was just over the easy cap of 140, so ease the pace slightly next time. Enjoy the kayaking! If you also do the circuit, do it first or a few hours apart, and log the kayaking as an activity with minutes and effort."
