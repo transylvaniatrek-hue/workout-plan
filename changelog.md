@@ -2,6 +2,14 @@
 
 Every plan change, newest first. The nightly adjuster and the weekly planner each add an entry; nothing is ever deleted. Each entry has the date it was written, who wrote it (nightly or weekly), and a table: Day, Block or exercise, Change, Reason (rule or log entry).
 
+## 2027-01-01 · nightly
+
+Reviewed: Fri Jan 1 (today, saved 4:25 PM ET), the only day since the Dec 31 nightly. Optional 20 min easy run not done (no time before the drive) → full rest day, load 0. Week so far: 275 + 0 + 240 + 155 + 465 + 0 ≈ 1,135 (week 2 ≈ 1,660). No hard sets today. No pain; no new PT, schedule or equipment information. Spike: no run, hike or carry today; none left this week. Sat heavy legs now follows a full rest day, which fits the structure rule. Restrictions: none expired; applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: Sat is indoors, so no outdoor Brevard sessions remain; no forecast check needed.
+
+| Day | Block or exercise | Change | Reason |
+| --- | --- | --- | --- |
+| Sat Jan 2 | Exercises and weights | No changes | Jan 1 rest adds nothing new; plan already fits the knee restriction |
+
 ## 2026-12-31 · nightly
 
 Reviewed: Thu Dec 31 (today, saved 11:41 PM ET), the only day since the last Dec 30 nightly. Travel circuit B done, all 4 rounds; session RPE 5, minutes not entered → plan's 30 min → load 150. Last-round reps: decline push-up 15 (easy, top of 10–15), single-leg glute bridge 15 per side (easy, top of 12–15), close-grip push-up 12 (right, top of 8–12), side plank 30 s per side (right), hollow hold 30 s (right), reverse crunch 15 (right, top of 12–15). Sea kayaking from the note (not entered as an activity): 90 min, calm water, effort ≈ 3.5 → load ≈ 315. Day total ≈ 465. Week so far: 275 + 0 + 240 + 155 + 465 ≈ 1,135. Hard sets today (right-rated stations, 4 each; primary 1, secondary 0.5): abs 10, triceps 4, chest 4, obliques 4, hip flexors 4, front delts 2, glutes 2; decline push-up and glute bridge rated easy, not counted. Kayaking isn't a run, hike or carry, so no spike check; optional Fri run 20 / 40 min (30-day longest, Dec 22) = 0.50. No pain; no new PT, schedule or equipment information. Jim asks whether a short run before Friday's drive is OK or whether full rest is better. Either fits the rules: an easy run isn't a hard run before Saturday's heavy legs, conditioning sessions this week are already at 3+, and the week's load is below week 2 (≈ 1,660). Restrictions: none expired; applied knee, knee-copenhagen, Training alone, jim-dislikes. Weather: Fri run is in Florida and Sat is indoors, so no outdoor Brevard sessions remain; no forecast check needed.
